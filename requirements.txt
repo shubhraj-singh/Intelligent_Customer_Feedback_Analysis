@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+nltk
+lorem
+transformers
+torch
+streamlit
+matplotlib
+prophet   # or fbprophet depending on environment
+sentence-transformers
+faiss-cpu
+joblib

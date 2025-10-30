@@ -1,0 +1,1501 @@
+id,source,datetime,feedback_text,rating
+1,social_media,2025-09-29T01:21:05.454696,Very satisfied with the customer service. Est ipsum quisquam numquam quiquia neque amet amet.,5
+2,chat,2025-05-22T21:58:05.454696,"Terrible user experience, crashed often. Dolorem numquam tempora sit magnam.",1
+3,survey,2025-05-24T16:24:05.454696,"Great product, loved the experience. Neque quiquia ipsum tempora est.",4
+4,survey,2025-10-29T12:46:05.454696,"Terrible user experience, crashed often. Neque aliquam dolor neque aliquam dolorem sed.",2
+5,survey,2025-08-10T11:53:05.454696,"Average experience, expected some improvements!!!",4
+6,survey,2025-06-03T19:03:05.454696,Product stopped working within a week. Sed etincidunt etincidunt quisquam dolorem quiquia.,1
+7,survey,2025-08-14T08:45:05.454696,Product stopped working within a week. Amet sed sed sit amet.,3
+8,social_media,2025-06-04T17:42:05.454696,"Good value for money, will recommend. Quisquam numquam dolore quiquia dolor sit porro dolore.",4
+9,in_app,2025-07-18T08:49:05.454696,Customer support didn't help at all. Labore est quaerat eius dolorem dolor consectetur.,1
+10,email,2025-06-29T20:51:05.454696,"Product is okay, nothing special.",5
+11,chat,2025-06-24T17:44:05.454696,"Terrible user experience, crashed often. Porro sit velit adipisci.",2
+12,chat,2025-09-05T23:30:05.454696,The app works as intended.,5
+13,email,2025-09-25T08:09:05.454696,Fast delivery and excellent packaging. Dolor non quaerat non amet ut ut.,5
+14,chat,2025-09-07T20:13:05.454696,Very satisfied with the customer service. Tempora quaerat ut labore.,4
+15,email,2025-05-26T10:40:05.454696,Customer support didn't help at all. Voluptatem quiquia sit quaerat aliquam quaerat.,2
+16,in_app,2025-05-21T11:57:05.454696,"Good value for money, will recommend. Numquam eius numquam voluptatem ut quiquia.",4
+17,email,2025-07-29T07:30:05.454696,"Average experience, expected some improvements.",3
+18,social_media,2025-05-17T21:51:05.454696,"Terrible user experience, crashed often. Quiquia modi quiquia ut consectetur sit sit.",3
+19,chat,2025-05-21T03:12:05.454696,Very satisfied with the customer service. Numquam labore est porro.,5
+20,in_app,2025-07-19T23:45:05.454696,Fast delivery and excellent packaging. Quaerat neque magnam dolor sit dolorem dolor labore.,5
+21,survey,2025-09-26T09:21:05.454696,Late delivery and item was damaged. Velit sed consectetur voluptatem.,3
+22,chat,2025-10-29T10:19:05.454696,Fast delivery and excellent packaging. Velit etincidunt neque eius quiquia ut sit.,5
+23,in_app,2025-05-07T19:53:05.454696,Fast delivery and excellent packaging. Est ut numquam adipisci aliquam quiquia eius.,4
+24,survey,2025-06-16T04:24:05.454696,"Great product, loved the experience. Voluptatem quisquam magnam porro ipsum ipsum non.",4
+25,in_app,2025-05-13T02:37:05.454696,Late delivery and item was damaged. Non porro modi velit modi consectetur amet.,1
+26,email,2025-08-24T06:04:05.454696,"Great product, loved the experience. Dolorem eius voluptatem quisquam labore etincidunt dolor ipsum.",4
+27,email,2025-08-07T04:19:05.454696,"Terrible user experience, crashed often!!! Quaerat dolorem non porro est.",3
+28,in_app,2025-09-08T19:12:05.454696,Product stopped working within a week. Magnam aliquam voluptatem neque modi amet aliquam dolore.,3
+29,social_media,2025-06-04T06:19:05.454696,Fast delivery and excellent packaging. Porro ut neque dolore etincidunt velit dolor.,5
+30,chat,2025-05-10T06:19:05.454696,"Good value for money, will recommend!!! Tempora tempora neque amet dolorem quaerat dolore etincidunt.",4
+31,social_media,2025-07-03T02:34:05.454696,Customer support didn't help at all. Etincidunt etincidunt aliquam amet.,3
+32,survey,2025-07-25T11:28:05.454696,"Product is okay, nothing special.",5
+33,survey,2025-05-20T12:11:05.454696,"Good value for money, will recommend!!! Quiquia consectetur quiquia numquam etincidunt.",4
+34,survey,2025-09-22T20:07:05.454696,Fast delivery and excellent packaging. Sit modi labore sit est est non quisquam.,4
+35,survey,2025-06-06T10:25:05.454696,"Good value for money, will recommend. Neque non tempora non modi.",4
+36,in_app,2025-07-09T01:29:05.454696,"Terrible user experience, crashed often. Magnam numquam dolor est ipsum eius aliquam.",3
+37,chat,2025-07-25T01:44:05.454696,The app works as intended.,3
+38,email,2025-10-05T21:07:05.454696,Very satisfied with the customer service. Dolor etincidunt quaerat aliquam etincidunt sit.,5
+39,email,2025-05-19T18:53:05.454696,"Great product, loved the experience. Etincidunt consectetur numquam non aliquam ut.",5
+40,chat,2025-10-20T23:18:05.454696,"Terrible user experience, crashed often. Sed consectetur etincidunt modi velit ipsum.",2
+41,social_media,2025-05-25T22:16:05.454696,Fast delivery and excellent packaging. Non non dolore sit.,5
+42,social_media,2025-06-14T06:10:05.454696,"Product is okay, nothing special.",4
+43,chat,2025-05-16T14:44:05.454696,Customer support didn't help at all. Velit voluptatem ipsum est.,3
+44,email,2025-05-25T00:53:05.454696,Product stopped working within a week. Aliquam non neque aliquam neque.,1
+45,chat,2025-07-09T03:01:05.454696,Very satisfied with the customer service. Labore est tempora dolore voluptatem dolorem.,4
+46,survey,2025-06-09T02:15:05.454696,Very satisfied with the customer service. Quiquia ipsum sit eius est velit.,4
+47,in_app,2025-08-18T21:19:05.454696,"Great product, loved the experience. Dolorem porro est consectetur voluptatem quisquam dolor.",5
+48,email,2025-05-05T22:26:05.454696,Very satisfied with the customer service. Magnam modi numquam labore eius est modi.,4
+49,in_app,2025-10-15T10:46:05.454696,Customer support didn't help at all. Voluptatem dolor tempora neque amet est numquam.,3
+50,survey,2025-06-02T09:35:05.454696,"Good value for money, will recommend. Quaerat labore velit porro quiquia.",4
+51,in_app,2025-06-22T07:33:05.454696,Very satisfied with the customer service. Dolore labore dolore sed quiquia.,4
+52,chat,2025-06-09T14:07:05.454696,Very satisfied with the customer service. Sit magnam ut numquam dolore neque.,4
+53,in_app,2025-07-30T13:38:05.454696,Very satisfied with the customer service. Etincidunt dolore dolorem ut.,4
+54,email,2025-06-06T12:00:05.454696,"Good value for money, will recommend. Ut dolorem amet quisquam magnam.",5
+55,in_app,2025-10-16T20:22:05.454696,Product stopped working within a week. Amet voluptatem quiquia quisquam.,3
+56,survey,2025-07-11T17:36:05.454696,Late delivery and item was damaged. Velit aliquam quiquia sed consectetur labore.,3
+57,in_app,2025-08-21T21:15:05.454696,"Great product, loved the experience. Quaerat amet modi est ipsum ipsum dolor.",4
+58,chat,2025-08-01T07:41:05.454696,Fast delivery and excellent packaging. Porro consectetur ipsum consectetur aliquam quaerat eius modi.,4
+59,chat,2025-07-29T14:49:05.454696,Fast delivery and excellent packaging. Aliquam aliquam sit quaerat tempora velit magnam.,4
+60,email,2025-07-14T03:47:05.454696,Fast delivery and excellent packaging. Modi ipsum non ut voluptatem dolore.,5
+61,in_app,2025-10-18T18:40:05.454696,"Good value for money, will recommend. Dolore labore ut sit etincidunt.",4
+62,in_app,2025-07-20T02:21:05.454696,Very satisfied with the customer service!!! Tempora neque sit eius magnam labore.,5
+63,email,2025-07-28T09:32:05.454696,Late delivery and item was damaged. Magnam quaerat magnam numquam numquam numquam.,2
+64,survey,2025-05-13T15:38:05.454696,Fast delivery and excellent packaging!!! Numquam modi neque sit magnam consectetur dolorem.,5
+65,survey,2025-05-26T06:21:05.454696,"Great product, loved the experience. Quiquia modi tempora tempora neque modi dolor.",5
+66,survey,2025-06-01T02:39:05.454696,"Good value for money, will recommend. Neque non porro non aliquam dolore.",4
+67,in_app,2025-08-06T04:54:05.454696,"Terrible user experience, crashed often. Numquam neque consectetur ipsum.",3
+68,in_app,2025-10-07T07:14:05.454696,"Good value for money, will recommend. Amet dolorem est est sit dolor sed.",5
+69,social_media,2025-07-08T17:55:05.454696,The app works as intended.,4
+70,email,2025-07-12T11:05:05.454696,Customer support didn't help at all. Porro labore velit dolore sed eius ipsum modi.,1
+71,email,2025-09-07T02:49:05.454696,Very satisfied with the customer service. Quisquam quiquia eius modi quiquia.,4
+72,chat,2025-10-19T05:35:05.454696,Product stopped working within a week. Consectetur ipsum sit dolore velit neque.,2
+73,social_media,2025-06-07T09:18:05.454696,"Great product, loved the experience!!! Etincidunt labore porro sed.",5
+74,survey,2025-10-15T10:11:05.454696,"Terrible user experience, crashed often. Labore tempora quiquia consectetur.",3
+75,in_app,2025-06-24T11:44:05.454696,"Terrible user experience, crashed often!!! Est aliquam neque dolore quaerat ipsum.",2
+76,survey,2025-09-18T18:55:05.454696,Fast delivery and excellent packaging. Quisquam non amet etincidunt eius amet velit dolore.,4
+77,email,2025-09-22T02:43:05.454696,"Great product, loved the experience. Sit dolorem etincidunt neque.",4
+78,email,2025-08-04T16:46:05.454696,Product stopped working within a week!!! Quiquia labore quisquam quaerat quiquia velit.,1
+79,survey,2025-10-10T23:27:05.454696,"Average experience, expected some improvements.",4
+80,survey,2025-06-10T12:11:05.454696,"Great product, loved the experience. Dolor sit voluptatem non dolorem.",4
+81,in_app,2025-06-13T13:26:05.454696,Late delivery and item was damaged. Aliquam magnam consectetur sed amet neque neque.,3
+82,chat,2025-06-22T13:01:05.454696,The app works as intended.,4
+83,chat,2025-06-22T17:56:05.454696,"Terrible user experience, crashed often. Ipsum amet velit quaerat eius aliquam.",1
+84,in_app,2025-06-26T15:57:05.454696,"Good value for money, will recommend. Quiquia non voluptatem etincidunt consectetur eius voluptatem porro.",5
+85,in_app,2025-09-28T18:24:05.454696,Fast delivery and excellent packaging. Labore voluptatem consectetur quaerat dolor quiquia magnam porro.,4
+86,chat,2025-10-12T05:30:05.454696,"Terrible user experience, crashed often. Adipisci dolore magnam quiquia sed.",1
+87,survey,2025-10-17T14:54:05.454696,"Good value for money, will recommend. Tempora porro labore eius.",5
+88,in_app,2025-08-11T19:19:05.454696,"Good value for money, will recommend. Sit labore amet ut.",5
+89,social_media,2025-05-19T04:03:05.454696,Very satisfied with the customer service. Adipisci ut numquam consectetur.,4
+90,chat,2025-06-24T19:59:05.454696,"Terrible user experience, crashed often. Non amet velit consectetur ut sit velit.",1
+91,survey,2025-09-17T06:03:05.454696,"Terrible user experience, crashed often. Sed dolore dolor velit sit neque modi modi.",2
+92,survey,2025-07-20T01:56:05.454696,"Good value for money, will recommend. Adipisci numquam est sit labore porro dolore.",4
+93,social_media,2025-08-25T14:32:05.454696,"Good value for money, will recommend. Etincidunt labore eius quisquam aliquam neque porro.",4
+94,in_app,2025-05-16T21:58:05.454696,"Good value for money, will recommend. Voluptatem amet magnam modi.",4
+95,email,2025-07-19T20:18:05.454696,"Good value for money, will recommend. Magnam amet quiquia ut velit.",4
+96,social_media,2025-07-25T13:21:05.454696,"Terrible user experience, crashed often. Sit sed voluptatem etincidunt quisquam.",2
+97,social_media,2025-09-25T11:11:05.454696,The app works as intended.,5
+98,in_app,2025-07-04T19:33:05.454696,Customer support didn't help at all. Magnam quiquia magnam dolor porro magnam numquam sed.,1
+99,chat,2025-09-17T03:30:05.454696,Customer support didn't help at all. Quisquam magnam velit etincidunt numquam quisquam.,2
+100,chat,2025-07-05T09:13:05.454696,Product stopped working within a week. Adipisci consectetur dolorem eius aliquam.,1
+101,social_media,2025-08-28T07:11:05.454696,Fast delivery and excellent packaging!!! Eius non ipsum dolor dolorem ut dolore.,5
+102,social_media,2025-09-03T15:53:05.454696,"Terrible user experience, crashed often. Sit labore numquam dolorem adipisci amet quiquia aliquam.",1
+103,social_media,2025-10-05T10:24:05.454696,Very satisfied with the customer service. Ut aliquam dolorem quiquia modi labore numquam magnam.,5
+104,chat,2025-10-08T07:52:05.454696,"Average experience, expected some improvements.",4
+105,chat,2025-08-21T11:16:05.454696,Late delivery and item was damaged!!! Consectetur dolorem etincidunt modi sed est dolor.,2
+106,in_app,2025-10-23T05:15:05.454696,"Good value for money, will recommend. Est consectetur velit neque.",5
+107,survey,2025-07-10T22:54:05.454696,Late delivery and item was damaged!!! Consectetur magnam tempora magnam labore sit labore dolorem.,3
+108,survey,2025-09-30T13:43:05.454696,"Great product, loved the experience. Etincidunt consectetur quaerat tempora eius magnam non.",4
+109,chat,2025-08-02T15:47:05.454696,The app works as intended.,5
+110,email,2025-10-12T07:33:05.454696,"Average experience, expected some improvements.",3
+111,in_app,2025-10-24T13:22:05.454696,"Product is okay, nothing special.",3
+112,social_media,2025-06-18T18:23:05.454696,Product stopped working within a week. Aliquam etincidunt est amet numquam.,3
+113,in_app,2025-06-11T07:15:05.454696,"Average experience, expected some improvements.",4
+114,survey,2025-06-25T03:10:05.454696,"Terrible user experience, crashed often. Eius consectetur dolore sit tempora amet dolor.",2
+115,survey,2025-05-25T05:07:05.454696,"Good value for money, will recommend. Velit magnam velit ipsum numquam quisquam amet quiquia.",4
+116,email,2025-05-04T10:19:05.454696,Product stopped working within a week. Numquam porro numquam modi magnam sit voluptatem modi.,2
+117,email,2025-10-27T10:00:05.454696,Fast delivery and excellent packaging. Neque adipisci adipisci sed ut numquam velit.,5
+118,email,2025-08-26T03:22:05.454696,Fast delivery and excellent packaging. Dolor adipisci aliquam voluptatem modi adipisci aliquam.,5
+119,survey,2025-06-07T22:21:05.454696,"Terrible user experience, crashed often. Sit numquam quiquia voluptatem.",3
+120,social_media,2025-09-03T13:33:05.454696,"Terrible user experience, crashed often. Est est velit ipsum quaerat dolore modi dolor.",3
+121,social_media,2025-07-13T07:23:05.454696,The app works as intended.,4
+122,in_app,2025-07-30T13:59:05.454696,"Terrible user experience, crashed often. Est ipsum neque velit numquam ut voluptatem.",3
+123,social_media,2025-09-20T20:39:05.454696,Very satisfied with the customer service. Consectetur dolor numquam amet.,4
+124,in_app,2025-08-26T19:38:05.454696,"Terrible user experience, crashed often. Numquam labore consectetur dolorem porro dolorem non.",1
+125,survey,2025-05-21T14:38:05.454696,Late delivery and item was damaged. Tempora est voluptatem sed voluptatem.,1
+126,social_media,2025-07-27T21:01:05.454696,"Product is okay, nothing special.",2
+127,chat,2025-09-07T15:18:05.454696,Very satisfied with the customer service!!! Aliquam neque voluptatem adipisci quiquia.,5
+128,chat,2025-10-26T14:38:05.454696,"Product is okay, nothing special!!!",3
+129,survey,2025-08-18T00:42:05.454696,"Good value for money, will recommend. Etincidunt ipsum labore sit magnam.",5
+130,in_app,2025-08-07T12:13:05.454696,Product stopped working within a week!!! Etincidunt dolor non quisquam neque ut porro dolore.,2
+131,email,2025-10-01T10:07:05.454696,"Average experience, expected some improvements.",4
+132,in_app,2025-05-04T21:01:05.454696,Late delivery and item was damaged. Ipsum sed voluptatem neque.,2
+133,chat,2025-10-14T09:43:05.454696,"Terrible user experience, crashed often. Non neque dolorem dolorem quiquia.",3
+134,social_media,2025-08-19T02:52:05.454696,Fast delivery and excellent packaging. Quaerat amet etincidunt ut quisquam adipisci sit porro.,4
+135,social_media,2025-09-09T03:23:05.454696,Product stopped working within a week. Etincidunt amet sed voluptatem dolore magnam consectetur numquam.,1
+136,email,2025-06-01T04:01:05.454696,"Great product, loved the experience. Quisquam adipisci ut numquam neque neque.",5
+137,social_media,2025-09-11T06:03:05.454696,"Terrible user experience, crashed often. Etincidunt tempora labore porro est dolore.",3
+138,chat,2025-09-27T05:29:05.454696,Very satisfied with the customer service. Sit ipsum neque sit modi ipsum porro dolor.,5
+139,chat,2025-08-24T23:23:05.454696,Late delivery and item was damaged. Ipsum sit adipisci eius non quaerat sed.,3
+140,survey,2025-06-06T19:56:05.454696,Fast delivery and excellent packaging. Dolore sed velit neque non dolore.,4
+141,chat,2025-07-30T00:41:05.454696,"Great product, loved the experience. Eius eius sit velit quiquia ipsum.",4
+142,email,2025-07-11T20:37:05.454696,"Terrible user experience, crashed often. Quaerat amet tempora ipsum aliquam.",1
+143,survey,2025-08-17T14:51:05.454696,Very satisfied with the customer service. Etincidunt dolor ut non voluptatem.,4
+144,survey,2025-05-29T02:14:05.454696,"Product is okay, nothing special.",3
+145,chat,2025-08-30T23:20:05.454696,Product stopped working within a week. Quisquam velit consectetur porro tempora dolore quaerat.,3
+146,chat,2025-09-30T13:16:05.454696,"Great product, loved the experience. Quaerat dolorem labore ipsum adipisci ut est.",4
+147,in_app,2025-10-03T08:21:05.454696,"Good value for money, will recommend. Quaerat est quiquia numquam numquam.",5
+148,in_app,2025-10-19T14:37:05.454696,Customer support didn't help at all. Consectetur neque sed aliquam sit modi porro.,1
+149,email,2025-09-13T12:53:05.454696,"Great product, loved the experience. Aliquam consectetur etincidunt dolorem sed porro ipsum.",4
+150,email,2025-06-03T14:34:05.454696,Fast delivery and excellent packaging. Neque non adipisci est ipsum sit etincidunt aliquam.,5
+151,social_media,2025-08-09T17:49:05.454696,Customer support didn't help at all!!! Amet eius aliquam quaerat tempora quiquia quiquia sed.,2
+152,social_media,2025-07-08T02:56:05.454696,Product stopped working within a week. Quaerat eius magnam ut porro.,3
+153,in_app,2025-07-16T10:08:05.454696,"Average experience, expected some improvements.",3
+154,chat,2025-10-21T08:03:05.454696,"Good value for money, will recommend. Etincidunt neque voluptatem quiquia quiquia.",4
+155,in_app,2025-08-17T09:08:05.454696,"Product is okay, nothing special.",4
+156,chat,2025-05-27T10:54:05.454696,"Average experience, expected some improvements.",5
+157,survey,2025-09-09T05:16:05.454696,Product stopped working within a week. Quaerat quisquam aliquam etincidunt quisquam amet.,2
+158,email,2025-10-18T08:28:05.454696,Fast delivery and excellent packaging. Neque sed labore modi dolore non sit.,4
+159,survey,2025-10-27T09:37:05.454696,"Great product, loved the experience. Amet sit aliquam consectetur dolore quaerat.",5
+160,in_app,2025-07-22T13:19:05.454696,Product stopped working within a week. Quaerat amet quiquia dolore ipsum.,1
+161,social_media,2025-08-29T19:12:05.454696,Late delivery and item was damaged. Velit eius dolor labore velit sit.,3
+162,social_media,2025-07-16T09:11:05.454696,Very satisfied with the customer service. Est tempora ut labore sed sed ipsum.,5
+163,chat,2025-08-28T21:20:05.454696,Fast delivery and excellent packaging. Etincidunt tempora etincidunt etincidunt magnam consectetur sed aliquam.,5
+164,chat,2025-07-05T12:09:05.454696,"Terrible user experience, crashed often!!! Est eius quiquia eius numquam amet.",1
+165,in_app,2025-07-11T20:45:05.454696,Very satisfied with the customer service. Dolor sit labore eius.,4
+166,social_media,2025-09-28T09:01:05.454696,"Great product, loved the experience. Numquam quiquia magnam ipsum sed porro numquam dolore.",5
+167,social_media,2025-08-21T10:56:05.454696,"Terrible user experience, crashed often. Voluptatem porro modi non quisquam est tempora.",3
+168,chat,2025-06-17T07:10:05.454696,"Good value for money, will recommend. Dolore amet porro dolor quaerat.",4
+169,email,2025-08-01T11:39:05.454696,Late delivery and item was damaged. Neque eius dolorem ipsum magnam sit porro.,3
+170,chat,2025-09-22T12:09:05.454696,The app works as intended.,2
+171,in_app,2025-05-28T06:50:05.454696,The app works as intended!!!,3
+172,social_media,2025-08-20T09:11:05.454696,"Terrible user experience, crashed often. Neque dolore etincidunt dolore.",2
+173,chat,2025-09-27T17:22:05.454696,Late delivery and item was damaged. Dolore quiquia amet magnam dolorem voluptatem.,2
+174,email,2025-07-06T21:59:05.454696,Very satisfied with the customer service. Etincidunt dolorem sed ipsum.,5
+175,social_media,2025-07-15T20:25:05.454696,"Terrible user experience, crashed often. Sit est dolor quisquam quiquia quiquia labore modi.",1
+176,chat,2025-07-20T08:34:05.454696,"Product is okay, nothing special.",5
+177,chat,2025-06-28T12:56:05.454696,Very satisfied with the customer service. Eius sed amet velit adipisci neque magnam amet.,4
+178,survey,2025-09-14T22:35:05.454696,"Good value for money, will recommend. Etincidunt eius eius voluptatem consectetur modi porro quisquam.",4
+179,in_app,2025-05-15T08:33:05.454696,The app works as intended.,2
+180,in_app,2025-08-11T23:54:05.454696,"Good value for money, will recommend. Numquam voluptatem eius velit.",4
+181,survey,2025-09-18T13:03:05.454696,"Terrible user experience, crashed often. Dolorem porro consectetur modi sed tempora.",2
+182,survey,2025-06-20T23:31:05.454696,The app works as intended.,4
+183,survey,2025-10-29T20:23:05.454696,Late delivery and item was damaged. Etincidunt eius numquam amet.,3
+184,email,2025-08-13T18:38:05.454696,"Great product, loved the experience. Dolorem eius numquam est dolore magnam.",5
+185,chat,2025-10-29T07:39:05.454696,Product stopped working within a week. Velit quiquia quaerat numquam.,3
+186,chat,2025-09-05T18:06:05.454696,Fast delivery and excellent packaging. Sit tempora dolorem ut.,5
+187,email,2025-09-27T17:23:05.454696,"Terrible user experience, crashed often. Voluptatem sit eius etincidunt.",2
+188,in_app,2025-06-24T17:21:05.454696,"Terrible user experience, crashed often. Modi modi consectetur aliquam voluptatem numquam aliquam.",1
+189,survey,2025-08-15T04:42:05.454696,"Average experience, expected some improvements.",1
+190,survey,2025-10-28T05:10:05.454696,Product stopped working within a week. Etincidunt labore ipsum aliquam aliquam sit.,3
+191,survey,2025-05-10T08:43:05.454696,"Terrible user experience, crashed often. Non amet tempora dolor.",1
+192,in_app,2025-07-16T20:05:05.454696,"Good value for money, will recommend. Quisquam quaerat porro labore voluptatem sit adipisci ipsum.",4
+193,chat,2025-07-19T11:09:05.454696,The app works as intended.,3
+194,in_app,2025-08-25T02:08:05.454696,Product stopped working within a week. Quisquam ipsum adipisci dolorem quiquia magnam magnam.,1
+195,survey,2025-05-27T23:50:05.454696,Customer support didn't help at all. Tempora sit dolorem voluptatem numquam quisquam quaerat.,2
+196,in_app,2025-09-24T00:30:05.454696,"Good value for money, will recommend. Modi quiquia etincidunt consectetur porro.",5
+197,social_media,2025-06-23T10:57:05.454696,"Terrible user experience, crashed often. Sed etincidunt porro tempora.",3
+198,survey,2025-09-19T23:53:05.454696,Fast delivery and excellent packaging. Quaerat velit adipisci quisquam.,5
+199,survey,2025-05-25T12:27:05.454696,"Good value for money, will recommend. Modi aliquam labore porro neque est ut.",5
+200,survey,2025-05-06T15:05:05.454696,"Product is okay, nothing special.",4
+201,chat,2025-05-25T20:07:05.454696,"Average experience, expected some improvements.",4
+202,in_app,2025-08-06T23:21:05.454696,Very satisfied with the customer service. Magnam quisquam labore sed quiquia est.,5
+203,email,2025-06-22T09:22:05.454696,"Great product, loved the experience. Eius adipisci consectetur sit magnam numquam neque est.",4
+204,survey,2025-06-16T04:41:05.454696,Late delivery and item was damaged. Amet dolor etincidunt adipisci eius tempora dolor.,2
+205,chat,2025-06-10T04:32:05.454696,"Average experience, expected some improvements.",4
+206,email,2025-06-10T23:17:05.454696,Very satisfied with the customer service. Non ut sed porro modi ut ipsum.,4
+207,email,2025-08-01T10:49:05.454696,"Terrible user experience, crashed often. Neque magnam non dolor dolorem aliquam.",2
+208,survey,2025-06-14T08:34:05.454696,"Average experience, expected some improvements.",5
+209,in_app,2025-05-31T13:12:05.454696,"Average experience, expected some improvements.",4
+210,chat,2025-06-10T13:42:05.454696,Very satisfied with the customer service. Tempora ipsum neque etincidunt consectetur dolorem amet est.,4
+211,chat,2025-08-25T19:32:05.454696,The app works as intended.,5
+212,survey,2025-09-11T00:44:05.454696,"Terrible user experience, crashed often. Adipisci etincidunt consectetur tempora.",3
+213,survey,2025-07-31T14:34:05.454696,"Product is okay, nothing special.",5
+214,social_media,2025-09-02T08:47:05.454696,"Great product, loved the experience. Porro dolorem magnam porro adipisci aliquam voluptatem.",4
+215,in_app,2025-08-03T17:58:05.454696,Late delivery and item was damaged. Sit modi est neque etincidunt consectetur amet numquam.,1
+216,in_app,2025-09-27T16:16:05.454696,"Good value for money, will recommend. Velit velit aliquam porro.",4
+217,chat,2025-09-23T00:56:05.454696,Product stopped working within a week. Quiquia eius porro dolore non.,3
+218,chat,2025-05-25T14:35:05.454696,"Good value for money, will recommend!!! Quiquia sit neque quaerat.",4
+219,social_media,2025-10-28T15:14:05.454696,"Good value for money, will recommend. Porro dolorem dolorem ipsum dolor.",5
+220,in_app,2025-05-27T02:10:05.454696,Late delivery and item was damaged. Neque eius dolor non ut.,2
+221,in_app,2025-05-15T20:01:05.454696,Customer support didn't help at all. Labore dolorem velit quisquam voluptatem numquam porro non.,1
+222,in_app,2025-08-01T14:55:05.454696,Very satisfied with the customer service. Ut eius etincidunt magnam eius velit tempora.,5
+223,survey,2025-07-17T05:35:05.454696,Customer support didn't help at all. Dolor dolore modi est ut magnam etincidunt.,3
+224,survey,2025-08-01T09:52:05.454696,Fast delivery and excellent packaging!!! Ut tempora labore eius quaerat magnam.,4
+225,email,2025-10-09T01:18:05.454696,"Great product, loved the experience. Dolore sit quaerat eius dolor labore sed.",4
+226,social_media,2025-05-17T04:48:05.454696,Late delivery and item was damaged. Sed dolor quaerat eius.,3
+227,in_app,2025-05-16T18:46:05.454696,"Good value for money, will recommend. Amet amet quaerat eius modi dolore ipsum.",5
+228,survey,2025-07-02T10:15:05.454696,"Product is okay, nothing special.",5
+229,social_media,2025-05-27T14:50:05.454696,"Good value for money, will recommend!!! Dolor eius velit aliquam neque dolore consectetur.",5
+230,survey,2025-09-11T18:20:05.454696,"Good value for money, will recommend. Voluptatem sed adipisci aliquam dolore.",5
+231,email,2025-08-06T16:05:05.454696,"Terrible user experience, crashed often. Velit sed voluptatem voluptatem porro.",1
+232,chat,2025-10-29T06:17:05.454696,Customer support didn't help at all. Quisquam porro adipisci eius numquam voluptatem.,3
+233,in_app,2025-10-15T01:23:05.454696,The app works as intended.,4
+234,email,2025-09-07T21:19:05.454696,Product stopped working within a week. Labore velit quisquam dolore quisquam.,1
+235,in_app,2025-09-24T01:32:05.454696,"Good value for money, will recommend. Dolor ipsum sed est.",4
+236,chat,2025-06-30T12:52:05.454696,"Average experience, expected some improvements.",5
+237,in_app,2025-07-19T15:53:05.454696,"Average experience, expected some improvements.",5
+238,social_media,2025-06-24T14:38:05.454696,"Product is okay, nothing special.",3
+239,chat,2025-08-29T19:52:05.454696,"Great product, loved the experience. Numquam dolore dolorem porro tempora non.",5
+240,survey,2025-05-21T21:40:05.454696,"Terrible user experience, crashed often. Modi quisquam dolore amet velit.",1
+241,email,2025-07-29T13:32:05.454696,Late delivery and item was damaged. Dolorem magnam modi neque neque.,3
+242,in_app,2025-07-27T05:19:05.454696,Product stopped working within a week. Amet quisquam dolorem quaerat eius est.,3
+243,in_app,2025-05-04T23:59:05.454696,Product stopped working within a week. Est ut magnam est quisquam sed magnam.,3
+244,email,2025-06-28T19:35:05.454696,Very satisfied with the customer service. Consectetur adipisci velit non ipsum.,5
+245,in_app,2025-08-01T02:27:05.454696,Fast delivery and excellent packaging. Tempora velit numquam consectetur dolor.,4
+246,social_media,2025-10-02T20:17:05.454696,"Good value for money, will recommend!!! Adipisci consectetur consectetur modi labore labore est eius.",4
+247,survey,2025-06-19T14:22:05.454696,"Great product, loved the experience. Adipisci velit ipsum est velit voluptatem neque porro.",4
+248,chat,2025-09-29T09:51:05.454696,Fast delivery and excellent packaging. Sit etincidunt consectetur labore sit ut.,5
+249,survey,2025-10-20T21:43:05.454696,Fast delivery and excellent packaging. Dolore labore modi magnam voluptatem dolorem.,5
+250,social_media,2025-06-10T22:46:05.454696,Late delivery and item was damaged. Quaerat tempora amet est consectetur ut.,2
+251,social_media,2025-09-05T02:46:05.454696,Customer support didn't help at all. Eius eius adipisci amet etincidunt etincidunt non.,3
+252,email,2025-08-27T09:47:05.454696,"Terrible user experience, crashed often. Dolore non adipisci non voluptatem.",1
+253,chat,2025-09-30T08:54:05.454696,"Terrible user experience, crashed often!!! Porro sit voluptatem quiquia sed quaerat.",3
+254,chat,2025-08-09T04:08:05.454696,The app works as intended.,4
+255,chat,2025-09-21T08:13:05.454696,The app works as intended.,4
+256,chat,2025-08-01T16:02:05.454696,"Good value for money, will recommend. Dolorem neque modi dolor.",5
+257,email,2025-09-03T20:21:05.454696,Fast delivery and excellent packaging. Sit etincidunt non eius consectetur.,5
+258,in_app,2025-09-22T10:53:05.454696,Customer support didn't help at all. Etincidunt quiquia eius consectetur ipsum modi aliquam.,3
+259,survey,2025-07-03T07:04:05.454696,Product stopped working within a week. Quisquam amet aliquam quaerat.,2
+260,chat,2025-06-29T13:24:05.454696,"Great product, loved the experience. Eius quaerat sit voluptatem.",5
+261,survey,2025-06-23T01:42:05.454696,Product stopped working within a week. Neque dolor quiquia ut.,2
+262,chat,2025-10-30T11:38:05.454696,Customer support didn't help at all. Magnam consectetur modi etincidunt dolor dolore quiquia.,2
+263,in_app,2025-10-06T06:26:05.454696,The app works as intended.,3
+264,social_media,2025-07-04T03:07:05.454696,"Great product, loved the experience. Modi voluptatem aliquam quaerat.",4
+265,social_media,2025-10-26T08:24:05.454696,"Average experience, expected some improvements!!!",4
+266,chat,2025-10-13T16:24:05.454696,Late delivery and item was damaged. Etincidunt dolore quiquia neque non magnam voluptatem sed.,2
+267,survey,2025-08-30T19:46:05.454696,"Good value for money, will recommend. Voluptatem porro etincidunt ut numquam labore porro labore.",4
+268,in_app,2025-08-03T04:35:05.454696,Product stopped working within a week. Ipsum adipisci consectetur dolore consectetur quisquam quisquam.,3
+269,in_app,2025-07-02T06:15:05.454696,Fast delivery and excellent packaging. Amet quisquam quaerat numquam amet.,5
+270,email,2025-06-29T19:01:05.454696,Fast delivery and excellent packaging. Velit sed quaerat etincidunt.,4
+271,survey,2025-05-20T14:17:05.454696,Very satisfied with the customer service. Ut adipisci tempora modi.,4
+272,chat,2025-07-18T01:29:05.454696,Late delivery and item was damaged. Adipisci eius labore eius neque adipisci dolore.,2
+273,social_media,2025-08-07T00:17:05.454696,Fast delivery and excellent packaging. Aliquam dolore adipisci magnam.,4
+274,survey,2025-08-21T10:19:05.454696,"Terrible user experience, crashed often. Dolorem eius ut est sit.",2
+275,social_media,2025-06-02T15:29:05.454696,"Average experience, expected some improvements.",1
+276,chat,2025-07-20T01:49:05.454696,"Terrible user experience, crashed often. Consectetur quiquia voluptatem quaerat non.",1
+277,survey,2025-08-17T06:13:05.454696,"Average experience, expected some improvements.",4
+278,email,2025-05-21T02:21:05.454696,Very satisfied with the customer service. Aliquam quisquam voluptatem dolore amet est quisquam.,5
+279,social_media,2025-07-30T10:49:05.454696,"Product is okay, nothing special.",4
+280,survey,2025-06-12T03:07:05.454696,"Good value for money, will recommend!!! Numquam non tempora est tempora sit ut.",4
+281,survey,2025-05-19T10:47:05.454696,Fast delivery and excellent packaging. Tempora sed dolor dolore.,5
+282,chat,2025-06-05T08:20:05.454696,"Terrible user experience, crashed often. Ut labore sit quaerat numquam adipisci dolore quisquam.",3
+283,in_app,2025-09-14T21:07:05.454696,"Great product, loved the experience. Tempora amet quaerat modi sed magnam neque ut.",5
+284,social_media,2025-09-15T13:00:05.454696,Fast delivery and excellent packaging. Adipisci dolor magnam consectetur dolor.,4
+285,in_app,2025-09-06T19:11:05.454696,Product stopped working within a week. Velit sit neque tempora quisquam est ipsum.,3
+286,social_media,2025-08-16T04:22:05.454696,Very satisfied with the customer service. Tempora labore etincidunt ipsum velit.,4
+287,social_media,2025-09-08T12:41:05.454696,"Terrible user experience, crashed often. Amet neque etincidunt quisquam.",2
+288,in_app,2025-07-01T17:59:05.454696,Late delivery and item was damaged. Amet amet adipisci labore amet non quisquam.,2
+289,survey,2025-06-12T00:30:05.454696,"Product is okay, nothing special.",5
+290,email,2025-08-17T01:52:05.454696,The app works as intended!!!,5
+291,social_media,2025-10-14T08:23:05.454696,"Good value for money, will recommend!!! Modi quisquam sed dolorem ut.",5
+292,email,2025-10-24T12:48:05.454696,"Average experience, expected some improvements.",1
+293,email,2025-05-28T19:58:05.454696,"Good value for money, will recommend. Consectetur aliquam sed tempora ut quisquam magnam eius.",5
+294,chat,2025-06-13T19:13:05.454696,Product stopped working within a week. Labore consectetur eius voluptatem neque neque.,2
+295,email,2025-09-21T02:12:05.454696,"Product is okay, nothing special!!!",2
+296,social_media,2025-09-29T13:03:05.454696,Very satisfied with the customer service. Porro quiquia dolorem quaerat tempora eius ipsum ipsum.,4
+297,survey,2025-06-26T04:45:05.454696,Customer support didn't help at all. Porro neque sed est ut labore.,3
+298,chat,2025-05-15T12:01:05.454696,"Product is okay, nothing special.",5
+299,social_media,2025-07-16T16:19:05.454696,Late delivery and item was damaged. Quiquia magnam numquam sit etincidunt porro sit ipsum.,2
+300,social_media,2025-09-21T00:37:05.454696,Product stopped working within a week. Eius labore labore magnam sed dolorem neque.,2
+301,in_app,2025-09-23T04:03:05.454696,"Product is okay, nothing special.",5
+302,email,2025-10-20T19:01:05.454696,Fast delivery and excellent packaging. Eius dolore neque labore.,5
+303,chat,2025-08-04T05:13:05.454696,Late delivery and item was damaged. Adipisci amet est numquam porro adipisci numquam ut.,1
+304,survey,2025-06-11T15:00:05.454696,Very satisfied with the customer service. Numquam modi dolore ut etincidunt dolorem sit.,4
+305,email,2025-09-19T15:35:05.454696,"Great product, loved the experience. Voluptatem modi dolor velit.",5
+306,chat,2025-06-15T07:16:05.454696,"Terrible user experience, crashed often. Tempora porro velit est etincidunt.",2
+307,chat,2025-05-24T07:03:05.454696,Fast delivery and excellent packaging. Ipsum sed voluptatem magnam tempora.,4
+308,in_app,2025-09-12T21:19:05.454696,"Terrible user experience, crashed often. Porro voluptatem tempora quisquam magnam.",3
+309,survey,2025-07-01T15:18:05.454696,"Great product, loved the experience. Tempora ipsum porro velit voluptatem ipsum labore neque.",4
+310,in_app,2025-07-16T17:27:05.454696,Customer support didn't help at all. Non porro dolor adipisci.,3
+311,in_app,2025-10-16T20:09:05.454696,"Good value for money, will recommend. Dolore consectetur neque consectetur eius magnam dolor quisquam.",4
+312,chat,2025-06-07T19:30:05.454696,Fast delivery and excellent packaging. Quisquam numquam tempora labore neque.,5
+313,survey,2025-05-22T22:21:05.454696,"Terrible user experience, crashed often!!! Est eius sed quaerat ipsum sed etincidunt.",2
+314,email,2025-06-02T12:38:05.454696,Customer support didn't help at all. Etincidunt amet adipisci ipsum ipsum.,2
+315,chat,2025-10-04T09:31:05.454696,Customer support didn't help at all. Voluptatem amet voluptatem quaerat aliquam.,3
+316,in_app,2025-10-23T21:57:05.454696,Late delivery and item was damaged. Magnam velit dolore dolor.,3
+317,chat,2025-06-25T03:20:05.454696,Product stopped working within a week. Amet quaerat non sed labore tempora numquam.,2
+318,social_media,2025-08-07T07:11:05.454696,"Good value for money, will recommend. Voluptatem porro etincidunt amet ut aliquam dolorem.",5
+319,in_app,2025-10-01T12:28:05.454696,"Average experience, expected some improvements.",4
+320,survey,2025-09-27T05:21:05.454696,"Great product, loved the experience. Consectetur consectetur quaerat eius ipsum.",4
+321,in_app,2025-05-21T01:02:05.454696,"Great product, loved the experience. Ut aliquam quaerat modi aliquam.",4
+322,survey,2025-10-05T12:26:05.454696,Late delivery and item was damaged. Amet aliquam quiquia velit ut quiquia neque.,3
+323,chat,2025-10-25T02:30:05.454696,"Great product, loved the experience. Adipisci dolorem sit tempora consectetur.",4
+324,survey,2025-06-18T05:49:05.454696,Late delivery and item was damaged. Modi quiquia consectetur non dolor magnam.,3
+325,social_media,2025-09-24T15:40:05.454696,Product stopped working within a week. Dolorem aliquam adipisci quisquam dolore ipsum.,3
+326,survey,2025-06-28T09:19:05.454696,Very satisfied with the customer service. Sed tempora tempora amet dolorem.,5
+327,survey,2025-07-19T20:01:05.454696,Fast delivery and excellent packaging. Porro modi magnam quaerat etincidunt.,4
+328,email,2025-07-08T11:51:05.454696,"Terrible user experience, crashed often. Ut dolorem consectetur sed.",3
+329,chat,2025-07-06T18:43:05.454696,"Average experience, expected some improvements.",2
+330,email,2025-10-24T01:29:05.454696,Product stopped working within a week. Sed tempora magnam est non.,2
+331,email,2025-08-30T07:23:05.454696,"Average experience, expected some improvements.",4
+332,survey,2025-09-27T13:07:05.454696,Late delivery and item was damaged. Etincidunt adipisci quiquia quaerat eius amet consectetur.,2
+333,in_app,2025-08-15T01:04:05.454696,Very satisfied with the customer service. Dolor sed adipisci eius sed.,4
+334,chat,2025-08-09T16:04:05.454696,"Terrible user experience, crashed often. Aliquam sit neque eius neque labore sit quaerat.",3
+335,survey,2025-10-08T01:35:05.454696,Customer support didn't help at all. Non tempora quisquam ipsum sit ipsum voluptatem.,2
+336,chat,2025-08-06T08:12:05.454696,"Great product, loved the experience!!! Dolorem sed sed neque voluptatem amet voluptatem neque.",5
+337,in_app,2025-09-26T17:02:05.454696,"Good value for money, will recommend. Adipisci magnam magnam quisquam numquam sed eius numquam.",4
+338,email,2025-05-03T23:51:05.454696,Customer support didn't help at all. Modi amet quiquia dolorem dolorem.,1
+339,social_media,2025-10-27T04:16:05.454696,Late delivery and item was damaged. Consectetur velit dolore adipisci modi.,2
+340,survey,2025-06-01T18:01:05.454696,Late delivery and item was damaged. Adipisci est porro quiquia ipsum consectetur dolor sit.,2
+341,survey,2025-09-22T12:54:05.454696,Customer support didn't help at all. Voluptatem dolore ut tempora amet quaerat aliquam.,1
+342,chat,2025-08-27T21:39:05.454696,"Great product, loved the experience. Non aliquam eius dolor eius.",5
+343,chat,2025-06-04T16:28:05.454696,Late delivery and item was damaged. Voluptatem labore tempora neque quiquia dolor dolor.,3
+344,email,2025-10-02T19:21:05.454696,"Average experience, expected some improvements.",4
+345,survey,2025-10-07T09:23:05.454696,Product stopped working within a week. Numquam magnam tempora magnam.,3
+346,email,2025-10-21T03:13:05.454696,The app works as intended.,4
+347,survey,2025-06-10T15:36:05.454696,"Terrible user experience, crashed often. Ut sit est ipsum tempora.",1
+348,email,2025-05-25T08:20:05.454696,Late delivery and item was damaged. Dolore modi etincidunt labore labore.,3
+349,social_media,2025-05-21T04:13:05.454696,"Great product, loved the experience. Etincidunt quisquam quisquam neque.",5
+350,survey,2025-05-07T20:01:05.454696,"Good value for money, will recommend. Tempora magnam amet velit consectetur tempora aliquam.",4
+351,social_media,2025-08-08T10:47:05.454696,Late delivery and item was damaged. Sed amet magnam porro non.,3
+352,in_app,2025-05-22T16:48:05.454696,Customer support didn't help at all. Labore magnam adipisci dolor adipisci etincidunt etincidunt magnam.,3
+353,survey,2025-08-22T23:54:05.454696,Late delivery and item was damaged. Quiquia non voluptatem quiquia magnam quaerat est.,3
+354,survey,2025-07-12T21:42:05.454696,Customer support didn't help at all. Ut aliquam quaerat velit amet.,1
+355,in_app,2025-08-31T12:46:05.454696,Very satisfied with the customer service. Dolorem quiquia modi ipsum modi.,4
+356,survey,2025-08-02T02:32:05.454696,Product stopped working within a week. Eius quaerat ipsum sed velit non.,2
+357,in_app,2025-10-16T22:20:05.454696,"Terrible user experience, crashed often. Voluptatem modi dolorem neque.",3
+358,chat,2025-09-27T06:00:05.454696,"Average experience, expected some improvements.",5
+359,social_media,2025-06-26T05:04:05.454696,"Great product, loved the experience. Velit magnam velit non est.",5
+360,social_media,2025-08-04T01:58:05.454696,"Good value for money, will recommend. Sed quiquia velit dolore.",5
+361,email,2025-10-25T01:13:05.454696,Very satisfied with the customer service. Magnam quaerat quaerat labore amet ut.,4
+362,chat,2025-10-21T13:09:05.454696,Customer support didn't help at all. Quisquam dolor amet quaerat ut adipisci sed aliquam.,3
+363,in_app,2025-08-14T09:21:05.454696,"Product is okay, nothing special.",2
+364,social_media,2025-06-30T00:48:05.454696,"Terrible user experience, crashed often!!! Numquam dolorem magnam est sed.",2
+365,chat,2025-07-05T06:30:05.454696,Late delivery and item was damaged. Neque ipsum est velit porro neque voluptatem labore.,3
+366,survey,2025-06-28T09:29:05.454696,"Great product, loved the experience. Ut dolorem magnam dolor modi tempora ut.",4
+367,survey,2025-08-07T15:48:05.454696,"Product is okay, nothing special.",4
+368,email,2025-07-16T10:03:05.454696,"Great product, loved the experience. Porro non ipsum labore aliquam quiquia neque.",4
+369,chat,2025-08-08T21:11:05.454696,"Great product, loved the experience. Est velit porro velit voluptatem porro tempora eius.",5
+370,social_media,2025-07-06T03:15:05.454696,"Great product, loved the experience. Dolore tempora tempora ipsum aliquam.",4
+371,email,2025-08-05T14:10:05.454696,"Product is okay, nothing special.",3
+372,survey,2025-09-10T19:54:05.454696,Late delivery and item was damaged. Voluptatem aliquam dolor etincidunt sit aliquam neque.,1
+373,survey,2025-05-27T18:42:05.454696,"Product is okay, nothing special.",5
+374,chat,2025-07-21T03:44:05.454696,"Product is okay, nothing special.",5
+375,email,2025-07-18T15:37:05.454696,Product stopped working within a week!!! Sit tempora sit numquam sit.,3
+376,email,2025-10-05T20:42:05.454696,"Good value for money, will recommend. Dolorem amet dolor magnam adipisci.",5
+377,in_app,2025-08-26T20:32:05.454696,Product stopped working within a week. Adipisci quiquia magnam est sed quiquia non.,1
+378,survey,2025-06-28T07:43:05.454696,The app works as intended.,5
+379,in_app,2025-07-11T10:38:05.454696,Product stopped working within a week. Velit porro adipisci etincidunt dolorem aliquam.,3
+380,email,2025-10-02T18:43:05.454696,The app works as intended.,3
+381,in_app,2025-09-06T08:34:05.454696,"Great product, loved the experience. Voluptatem ipsum etincidunt quisquam.",4
+382,social_media,2025-07-10T13:59:05.454696,Product stopped working within a week. Voluptatem adipisci quisquam neque dolor voluptatem sed ut.,2
+383,social_media,2025-07-26T18:28:05.454696,"Good value for money, will recommend!!! Neque modi quisquam dolor voluptatem.",5
+384,in_app,2025-08-24T23:52:05.454696,Customer support didn't help at all. Sed consectetur quaerat ut neque modi dolor dolorem.,1
+385,chat,2025-05-20T16:13:05.454696,Very satisfied with the customer service. Etincidunt etincidunt sit neque adipisci.,4
+386,email,2025-05-06T17:05:05.454696,Late delivery and item was damaged. Ut tempora aliquam numquam.,3
+387,survey,2025-10-21T16:53:05.454696,Late delivery and item was damaged. Eius velit sit consectetur porro.,2
+388,survey,2025-09-08T10:04:05.454696,"Terrible user experience, crashed often. Quiquia quiquia etincidunt dolore consectetur labore ut.",3
+389,chat,2025-05-05T08:22:05.454696,Late delivery and item was damaged!!! Porro ipsum aliquam velit etincidunt numquam.,2
+390,email,2025-09-26T13:48:05.454696,Late delivery and item was damaged!!! Ut quiquia eius neque dolorem consectetur.,3
+391,email,2025-09-11T13:19:05.454696,"Terrible user experience, crashed often. Quaerat quiquia modi quisquam quiquia tempora voluptatem.",2
+392,survey,2025-07-21T13:15:05.454696,"Great product, loved the experience. Magnam quiquia eius modi.",4
+393,chat,2025-08-15T04:09:05.454696,"Great product, loved the experience. Eius porro dolore quisquam aliquam aliquam amet.",5
+394,in_app,2025-09-16T15:13:05.454696,Fast delivery and excellent packaging. Dolorem dolorem consectetur consectetur.,4
+395,email,2025-08-04T22:19:05.454696,Fast delivery and excellent packaging. Neque sed velit porro.,4
+396,survey,2025-06-16T20:37:05.454696,Product stopped working within a week. Eius sit est magnam.,2
+397,in_app,2025-08-09T02:55:05.454696,Customer support didn't help at all. Amet tempora consectetur consectetur dolor dolor etincidunt amet.,3
+398,chat,2025-07-19T13:02:05.454696,Very satisfied with the customer service. Sed quaerat labore sed quisquam dolor.,4
+399,social_media,2025-09-27T04:56:05.454696,"Great product, loved the experience. Sit velit dolore est sit modi.",5
+400,survey,2025-05-09T17:38:05.454696,Fast delivery and excellent packaging. Porro sit numquam dolorem ipsum sit quiquia labore.,4
+401,in_app,2025-10-12T13:48:05.454696,"Product is okay, nothing special.",5
+402,social_media,2025-10-04T15:30:05.454696,"Good value for money, will recommend. Modi quisquam non labore tempora consectetur.",4
+403,survey,2025-09-16T20:32:05.454696,Product stopped working within a week!!! Sit labore magnam tempora quiquia porro tempora.,1
+404,email,2025-09-25T11:26:05.454696,Customer support didn't help at all. Numquam labore magnam quisquam.,1
+405,email,2025-10-03T07:54:05.454696,Late delivery and item was damaged. Numquam ut velit eius velit quiquia magnam.,3
+406,in_app,2025-05-26T12:16:05.454696,Product stopped working within a week. Ipsum numquam aliquam adipisci quaerat sit modi ut.,3
+407,chat,2025-05-15T01:22:05.454696,Product stopped working within a week. Voluptatem modi sed etincidunt.,3
+408,social_media,2025-09-07T23:49:05.454696,"Great product, loved the experience. Modi quaerat est quaerat eius porro numquam.",5
+409,chat,2025-06-20T17:12:05.454696,"Product is okay, nothing special.",3
+410,social_media,2025-09-10T00:51:05.454696,"Great product, loved the experience!!! Consectetur magnam labore modi amet sit eius.",5
+411,social_media,2025-10-11T00:31:05.454696,Product stopped working within a week!!! Ipsum dolorem amet non sit adipisci.,2
+412,in_app,2025-07-27T09:52:05.454696,"Terrible user experience, crashed often. Sed velit numquam porro quisquam modi sit sit.",2
+413,email,2025-08-22T18:51:05.454696,"Good value for money, will recommend. Numquam consectetur dolor velit ipsum ut amet ut.",4
+414,in_app,2025-08-28T07:47:05.454696,Customer support didn't help at all!!! Modi dolorem consectetur quaerat quaerat.,2
+415,survey,2025-06-09T16:58:05.454696,"Good value for money, will recommend. Eius velit adipisci ut est quiquia.",4
+416,email,2025-10-07T20:22:05.454696,Late delivery and item was damaged!!! Aliquam dolor numquam dolorem dolor velit labore est.,3
+417,social_media,2025-06-21T02:22:05.454696,Customer support didn't help at all. Quisquam eius quisquam numquam labore quisquam.,2
+418,email,2025-05-29T04:51:05.454696,"Good value for money, will recommend. Amet quisquam sed numquam neque quaerat adipisci amet.",4
+419,social_media,2025-10-15T08:22:05.454696,Very satisfied with the customer service. Magnam etincidunt sed labore.,4
+420,chat,2025-07-09T23:24:05.454696,"Terrible user experience, crashed often!!! Voluptatem ut dolor adipisci dolorem magnam tempora tempora.",2
+421,email,2025-06-27T15:38:05.454696,Very satisfied with the customer service. Sit aliquam tempora velit modi amet dolorem.,4
+422,social_media,2025-10-26T23:38:05.454696,"Average experience, expected some improvements.",3
+423,survey,2025-08-31T01:22:05.454696,Very satisfied with the customer service. Neque numquam consectetur amet porro.,5
+424,email,2025-07-13T22:25:05.454696,"Terrible user experience, crashed often. Consectetur modi tempora consectetur.",3
+425,social_media,2025-10-02T23:02:05.454696,"Product is okay, nothing special.",4
+426,survey,2025-05-09T02:55:05.454696,Very satisfied with the customer service. Sit est modi neque modi.,4
+427,survey,2025-05-08T03:28:05.454696,"Good value for money, will recommend. Est quisquam modi magnam etincidunt sed.",5
+428,chat,2025-09-05T15:34:05.454696,The app works as intended.,5
+429,in_app,2025-05-09T00:58:05.454696,"Good value for money, will recommend. Velit quaerat aliquam etincidunt ipsum.",4
+430,survey,2025-09-07T12:00:05.454696,"Average experience, expected some improvements.",3
+431,in_app,2025-06-11T12:49:05.454696,"Average experience, expected some improvements.",5
+432,in_app,2025-08-18T18:50:05.454696,"Terrible user experience, crashed often. Consectetur neque dolorem labore etincidunt magnam.",3
+433,social_media,2025-09-06T07:33:05.454696,Customer support didn't help at all. Consectetur non porro non consectetur dolore est.,1
+434,chat,2025-07-26T13:09:05.454696,The app works as intended.,3
+435,survey,2025-05-13T20:24:05.454696,"Great product, loved the experience. Non quisquam numquam dolore dolore.",5
+436,chat,2025-07-25T11:09:05.454696,Product stopped working within a week. Etincidunt labore etincidunt ipsum neque tempora magnam.,2
+437,survey,2025-08-11T06:50:05.454696,Fast delivery and excellent packaging. Ut sit dolore tempora labore non.,5
+438,in_app,2025-06-04T04:18:05.454696,"Great product, loved the experience. Est sed sit neque adipisci.",4
+439,social_media,2025-08-17T17:18:05.454696,"Good value for money, will recommend. Numquam amet labore dolor sit neque.",4
+440,in_app,2025-10-25T14:12:05.454696,The app works as intended.,5
+441,chat,2025-08-23T23:25:05.454696,"Great product, loved the experience. Quisquam ipsum etincidunt ut consectetur adipisci neque porro.",4
+442,in_app,2025-09-02T16:10:05.454696,"Terrible user experience, crashed often. Sit etincidunt voluptatem velit etincidunt magnam.",3
+443,in_app,2025-09-03T07:51:05.454696,Product stopped working within a week. Modi quisquam voluptatem quisquam.,3
+444,survey,2025-07-01T19:46:05.454696,"Average experience, expected some improvements.",3
+445,social_media,2025-06-22T02:49:05.454696,"Good value for money, will recommend. Quaerat quaerat modi dolore.",5
+446,social_media,2025-10-03T05:03:05.454696,Fast delivery and excellent packaging. Adipisci modi sit dolor quisquam adipisci labore quiquia.,4
+447,survey,2025-06-05T20:53:05.454696,Very satisfied with the customer service. Magnam labore porro sit quisquam.,5
+448,chat,2025-08-30T10:06:05.454696,Fast delivery and excellent packaging. Consectetur modi amet sit est.,5
+449,email,2025-08-08T21:38:05.454696,"Product is okay, nothing special.",4
+450,social_media,2025-09-05T00:03:05.454696,Customer support didn't help at all. Velit sit etincidunt tempora etincidunt.,1
+451,survey,2025-08-07T13:58:05.454696,Very satisfied with the customer service. Porro aliquam eius aliquam.,4
+452,social_media,2025-05-10T05:16:05.454696,"Average experience, expected some improvements.",4
+453,email,2025-09-29T09:29:05.454696,"Terrible user experience, crashed often!!! Consectetur velit neque adipisci aliquam est consectetur voluptatem.",1
+454,chat,2025-07-29T12:59:05.454696,Product stopped working within a week. Tempora est velit dolor tempora dolor non aliquam.,3
+455,chat,2025-07-07T17:35:05.454696,Fast delivery and excellent packaging. Tempora consectetur sed quaerat non quisquam non velit.,5
+456,survey,2025-10-11T10:09:05.454696,Customer support didn't help at all. Magnam sed sit magnam magnam.,1
+457,survey,2025-10-17T06:23:05.454696,"Product is okay, nothing special.",4
+458,survey,2025-07-19T17:33:05.454696,"Product is okay, nothing special.",5
+459,in_app,2025-06-18T16:46:05.454696,The app works as intended!!!,3
+460,social_media,2025-06-27T08:48:05.454696,"Average experience, expected some improvements.",4
+461,social_media,2025-09-02T23:27:05.454696,"Great product, loved the experience. Adipisci modi dolore magnam aliquam quisquam ipsum.",4
+462,chat,2025-07-15T18:34:05.454696,Product stopped working within a week. Magnam tempora ut labore.,3
+463,social_media,2025-09-23T22:44:05.454696,"Terrible user experience, crashed often. Adipisci est dolore dolorem aliquam.",3
+464,chat,2025-06-05T09:29:05.454696,"Terrible user experience, crashed often. Est labore est aliquam labore ut.",1
+465,in_app,2025-07-09T14:41:05.454696,"Good value for money, will recommend. Non quisquam dolor dolore neque numquam est numquam.",4
+466,social_media,2025-07-05T16:03:05.454696,"Good value for money, will recommend. Etincidunt dolore etincidunt aliquam etincidunt tempora aliquam.",4
+467,social_media,2025-07-13T13:32:05.454696,Very satisfied with the customer service!!! Sed non est quaerat numquam.,5
+468,email,2025-06-27T16:17:05.454696,"Good value for money, will recommend. Porro tempora modi quiquia numquam est.",5
+469,survey,2025-08-10T21:37:05.454696,Late delivery and item was damaged. Modi porro numquam consectetur magnam amet porro.,2
+470,in_app,2025-06-03T13:00:05.454696,"Terrible user experience, crashed often. Adipisci dolore consectetur quisquam consectetur est labore.",2
+471,email,2025-05-07T19:11:05.454696,Very satisfied with the customer service!!! Non aliquam etincidunt tempora amet.,5
+472,survey,2025-07-11T17:59:05.454696,Very satisfied with the customer service. Quisquam ipsum voluptatem adipisci quisquam quiquia.,5
+473,in_app,2025-08-26T04:10:05.454696,"Terrible user experience, crashed often. Porro ut etincidunt modi ut numquam aliquam non.",3
+474,email,2025-08-10T21:14:05.454696,"Average experience, expected some improvements!!!",3
+475,social_media,2025-09-06T10:24:05.454696,"Product is okay, nothing special.",5
+476,chat,2025-08-02T19:08:05.454696,"Great product, loved the experience. Sed etincidunt eius magnam.",4
+477,email,2025-07-23T15:22:05.454696,Customer support didn't help at all. Sit dolore aliquam ipsum.,2
+478,chat,2025-10-13T03:46:05.454696,Fast delivery and excellent packaging. Sit non modi tempora quisquam dolor.,5
+479,email,2025-08-12T05:49:05.454696,"Great product, loved the experience. Eius aliquam tempora dolor etincidunt etincidunt.",4
+480,chat,2025-06-25T07:51:05.454696,"Good value for money, will recommend. Velit quiquia tempora dolor porro sit dolore.",5
+481,chat,2025-08-10T09:29:05.454696,Very satisfied with the customer service. Est adipisci est ut non magnam tempora.,4
+482,chat,2025-06-09T07:26:05.454696,Fast delivery and excellent packaging. Adipisci voluptatem quaerat sed magnam quiquia tempora adipisci.,5
+483,social_media,2025-06-24T21:54:05.454696,Product stopped working within a week. Porro sit voluptatem ipsum.,3
+484,social_media,2025-09-22T19:18:05.454696,"Average experience, expected some improvements.",4
+485,survey,2025-06-01T15:47:05.454696,Customer support didn't help at all. Dolore sed neque quaerat quiquia quiquia neque quisquam.,3
+486,chat,2025-05-26T11:20:05.454696,Customer support didn't help at all. Velit labore magnam numquam etincidunt.,1
+487,social_media,2025-07-14T19:06:05.454696,"Great product, loved the experience. Eius dolor quiquia sit dolor.",4
+488,email,2025-10-07T04:29:05.454696,"Great product, loved the experience. Quiquia aliquam ipsum etincidunt voluptatem magnam consectetur.",5
+489,survey,2025-09-09T20:34:05.454696,Fast delivery and excellent packaging. Porro tempora consectetur etincidunt est magnam.,5
+490,email,2025-10-17T08:13:05.454696,Very satisfied with the customer service. Quiquia dolorem ipsum ipsum dolorem tempora tempora.,4
+491,in_app,2025-08-16T10:56:05.454696,Late delivery and item was damaged. Aliquam non modi voluptatem non quiquia magnam adipisci.,1
+492,social_media,2025-08-02T08:53:05.454696,"Product is okay, nothing special.",3
+493,social_media,2025-06-25T14:59:05.454696,Customer support didn't help at all. Sit velit dolore sed est velit quaerat non.,1
+494,social_media,2025-09-20T16:50:05.454696,Late delivery and item was damaged. Adipisci ut sed non tempora non.,3
+495,in_app,2025-08-31T07:07:05.454696,Fast delivery and excellent packaging. Voluptatem eius modi adipisci sit quaerat dolor.,4
+496,chat,2025-06-10T15:07:05.454696,"Great product, loved the experience. Dolor non dolorem etincidunt amet.",5
+497,in_app,2025-10-24T09:23:05.454696,"Average experience, expected some improvements.",3
+498,in_app,2025-08-13T05:48:05.454696,"Terrible user experience, crashed often!!! Eius magnam adipisci magnam ut.",2
+499,chat,2025-10-29T03:15:05.454696,Very satisfied with the customer service. Porro eius voluptatem ipsum.,4
+500,survey,2025-08-25T15:34:05.454696,Late delivery and item was damaged. Quisquam velit amet magnam.,3
+501,email,2025-10-30T11:25:05.454696,"Great product, loved the experience. Ut dolore magnam consectetur sed modi dolore.",4
+502,social_media,2025-05-30T23:08:05.454696,Customer support didn't help at all!!! Ut neque non non numquam consectetur.,2
+503,survey,2025-06-26T12:57:05.454696,"Terrible user experience, crashed often. Voluptatem dolorem quisquam sed adipisci tempora etincidunt.",2
+504,email,2025-05-11T21:10:05.454696,"Terrible user experience, crashed often. Tempora amet voluptatem voluptatem ipsum magnam non dolor.",3
+505,email,2025-07-09T08:33:05.454696,Very satisfied with the customer service. Dolore tempora porro dolorem.,4
+506,in_app,2025-10-07T07:46:05.454696,The app works as intended.,3
+507,chat,2025-10-10T20:14:05.454696,Product stopped working within a week. Velit consectetur aliquam quisquam numquam.,2
+508,email,2025-06-04T22:57:05.454696,Late delivery and item was damaged!!! Velit dolore modi quiquia quaerat velit dolorem.,3
+509,survey,2025-05-14T22:03:05.454696,Fast delivery and excellent packaging. Ut etincidunt consectetur velit quisquam etincidunt.,5
+510,chat,2025-10-20T00:31:05.454696,"Average experience, expected some improvements.",3
+511,in_app,2025-08-02T01:50:05.454696,Late delivery and item was damaged. Modi magnam ut sit aliquam.,3
+512,in_app,2025-09-15T09:18:05.454696,Late delivery and item was damaged. Tempora modi modi dolorem quisquam voluptatem dolorem neque.,3
+513,survey,2025-06-05T20:29:05.454696,Product stopped working within a week. Est porro ut quaerat labore sed amet.,1
+514,survey,2025-08-25T00:52:05.454696,"Great product, loved the experience. Quisquam sed ut ipsum dolore dolore quisquam amet.",4
+515,chat,2025-06-17T08:12:05.454696,"Product is okay, nothing special.",3
+516,email,2025-06-21T01:00:05.454696,Customer support didn't help at all. Eius quiquia adipisci numquam non etincidunt dolor porro.,3
+517,email,2025-09-23T08:06:05.454696,"Great product, loved the experience. Adipisci magnam porro dolore.",5
+518,chat,2025-09-06T20:29:05.454696,Fast delivery and excellent packaging. Non labore sit etincidunt aliquam dolorem ut.,4
+519,social_media,2025-08-09T19:36:05.454696,Very satisfied with the customer service. Adipisci magnam voluptatem adipisci modi.,4
+520,chat,2025-06-06T15:32:05.454696,The app works as intended.,3
+521,in_app,2025-07-14T05:42:05.454696,Late delivery and item was damaged. Quiquia etincidunt est tempora quiquia adipisci.,3
+522,survey,2025-08-15T15:15:05.454696,"Great product, loved the experience. Numquam ipsum sed numquam dolore eius.",5
+523,email,2025-07-23T00:26:05.454696,Customer support didn't help at all. Etincidunt quiquia ipsum numquam velit consectetur eius.,2
+524,social_media,2025-07-28T17:54:05.454696,"Good value for money, will recommend. Consectetur consectetur non ipsum dolore modi quaerat est.",5
+525,email,2025-10-05T20:05:05.454696,"Average experience, expected some improvements.",5
+526,survey,2025-09-03T07:46:05.454696,Late delivery and item was damaged. Quaerat ipsum tempora quiquia dolor numquam dolore.,1
+527,survey,2025-06-04T20:56:05.454696,The app works as intended.,5
+528,email,2025-08-02T14:15:05.454696,"Good value for money, will recommend. Labore quisquam est est amet.",5
+529,in_app,2025-08-04T00:02:05.454696,Fast delivery and excellent packaging. Quaerat porro etincidunt numquam voluptatem consectetur quiquia.,5
+530,chat,2025-09-21T14:00:05.454696,"Terrible user experience, crashed often!!! Amet sed non eius.",1
+531,chat,2025-08-07T17:39:05.454696,Late delivery and item was damaged. Consectetur eius dolorem tempora est aliquam dolore.,1
+532,social_media,2025-08-26T05:59:05.454696,Late delivery and item was damaged. Ut sed eius quiquia magnam.,1
+533,chat,2025-06-11T18:41:05.454696,"Terrible user experience, crashed often. Amet quiquia labore dolorem velit porro consectetur.",3
+534,chat,2025-07-06T03:01:05.454696,The app works as intended.,4
+535,survey,2025-08-23T12:06:05.454696,"Good value for money, will recommend. Dolore non ut sit voluptatem etincidunt etincidunt neque.",4
+536,email,2025-05-10T07:00:05.454696,"Product is okay, nothing special.",5
+537,chat,2025-10-15T14:16:05.454696,Customer support didn't help at all. Amet velit numquam labore quisquam eius est quaerat.,2
+538,survey,2025-10-21T08:22:05.454696,Late delivery and item was damaged. Amet numquam ipsum quisquam amet quiquia.,2
+539,in_app,2025-10-18T06:07:05.454696,Product stopped working within a week. Etincidunt magnam non eius.,2
+540,in_app,2025-08-22T18:03:05.454696,Late delivery and item was damaged. Non amet eius sed dolorem.,3
+541,in_app,2025-09-26T10:50:05.454696,"Good value for money, will recommend!!! Etincidunt modi voluptatem non.",5
+542,survey,2025-05-12T17:05:05.454696,"Great product, loved the experience. Quisquam neque velit tempora.",4
+543,chat,2025-09-28T10:11:05.454696,"Product is okay, nothing special.",2
+544,social_media,2025-05-16T00:01:05.454696,"Great product, loved the experience. Dolore numquam non quiquia.",4
+545,in_app,2025-05-08T10:16:05.454696,"Great product, loved the experience. Porro tempora etincidunt eius neque.",4
+546,email,2025-08-22T17:03:05.454696,Very satisfied with the customer service. Dolorem dolore velit etincidunt.,4
+547,chat,2025-07-24T19:42:05.454696,"Great product, loved the experience. Magnam porro quaerat labore quaerat dolore.",5
+548,email,2025-10-14T14:01:05.454696,Very satisfied with the customer service. Magnam amet sit porro.,4
+549,email,2025-10-08T12:52:05.454696,Fast delivery and excellent packaging!!! Dolor porro magnam numquam labore.,4
+550,social_media,2025-06-12T01:08:05.454696,Product stopped working within a week. Quaerat consectetur dolorem dolore.,1
+551,email,2025-09-18T18:39:05.454696,The app works as intended!!!,3
+552,in_app,2025-05-16T09:39:05.454696,The app works as intended.,4
+553,email,2025-09-28T07:21:05.454696,"Average experience, expected some improvements.",4
+554,survey,2025-06-21T15:47:05.454696,Product stopped working within a week. Consectetur neque velit dolorem ipsum sit.,3
+555,survey,2025-08-05T02:37:05.454696,Very satisfied with the customer service. Non labore dolorem dolore.,5
+556,social_media,2025-07-14T19:28:05.454696,The app works as intended.,5
+557,email,2025-08-24T18:11:05.454696,"Great product, loved the experience. Dolor etincidunt quaerat tempora.",4
+558,in_app,2025-09-01T15:49:05.454696,Product stopped working within a week. Modi dolore amet dolorem aliquam.,1
+559,chat,2025-07-19T16:03:05.454696,Late delivery and item was damaged. Modi modi consectetur dolore eius dolor amet eius.,2
+560,email,2025-08-20T20:17:05.454696,Late delivery and item was damaged. Modi est dolor sed consectetur.,2
+561,chat,2025-10-30T08:30:05.454696,Fast delivery and excellent packaging. Consectetur quiquia non consectetur modi labore.,5
+562,email,2025-09-06T18:47:05.454696,The app works as intended.,5
+563,social_media,2025-09-24T05:56:05.454696,Late delivery and item was damaged. Etincidunt eius modi neque est eius amet.,2
+564,in_app,2025-07-08T08:57:05.454696,Late delivery and item was damaged. Labore eius dolorem dolorem aliquam labore.,1
+565,social_media,2025-06-13T08:58:05.454696,"Good value for money, will recommend. Velit quiquia adipisci etincidunt etincidunt.",5
+566,email,2025-10-17T19:12:05.454696,"Average experience, expected some improvements!!!",5
+567,chat,2025-09-22T08:33:05.454696,Fast delivery and excellent packaging. Sed dolor modi magnam.,4
+568,social_media,2025-09-29T02:53:05.454696,"Great product, loved the experience. Modi adipisci sed tempora.",5
+569,survey,2025-06-30T01:44:05.454696,"Average experience, expected some improvements.",4
+570,email,2025-06-04T03:02:05.454696,Late delivery and item was damaged. Voluptatem sed magnam velit adipisci velit.,3
+571,in_app,2025-06-05T13:20:05.454696,Customer support didn't help at all. Numquam sit dolorem aliquam ipsum sed quiquia dolorem.,3
+572,email,2025-05-23T14:01:05.454696,"Product is okay, nothing special.",4
+573,chat,2025-06-25T11:12:05.454696,"Great product, loved the experience. Quisquam est consectetur non modi eius non quiquia.",5
+574,social_media,2025-07-13T11:15:05.454696,Customer support didn't help at all. Ipsum amet etincidunt sed ut est.,3
+575,email,2025-05-15T01:29:05.454696,Customer support didn't help at all. Aliquam est est modi voluptatem.,1
+576,chat,2025-06-29T17:02:05.454696,Very satisfied with the customer service. Quisquam amet ut dolore etincidunt.,4
+577,in_app,2025-08-06T17:10:05.454696,"Terrible user experience, crashed often. Quisquam non consectetur quiquia eius adipisci aliquam.",2
+578,social_media,2025-07-25T04:17:05.454696,"Terrible user experience, crashed often. Dolor etincidunt adipisci quaerat.",3
+579,chat,2025-06-17T01:25:05.454696,Customer support didn't help at all. Sed sit porro ipsum etincidunt.,3
+580,social_media,2025-08-12T04:32:05.454696,Customer support didn't help at all. Labore aliquam aliquam numquam sit ut sit.,1
+581,chat,2025-08-03T18:22:05.454696,"Great product, loved the experience. Magnam amet adipisci modi ipsum quisquam sed.",4
+582,survey,2025-07-12T08:58:05.454696,The app works as intended.,2
+583,chat,2025-08-21T00:24:05.454696,"Good value for money, will recommend. Consectetur neque adipisci dolorem.",5
+584,social_media,2025-09-19T09:50:05.454696,"Great product, loved the experience. Quisquam tempora quisquam quisquam sit dolore amet.",4
+585,email,2025-09-25T17:49:05.454696,"Great product, loved the experience. Etincidunt etincidunt consectetur quaerat quiquia sit.",4
+586,in_app,2025-08-25T23:02:05.454696,Fast delivery and excellent packaging!!! Eius ipsum ut magnam consectetur est consectetur sed.,4
+587,email,2025-07-18T12:08:05.454696,"Terrible user experience, crashed often. Quisquam amet neque est voluptatem velit.",1
+588,in_app,2025-05-19T00:43:05.454696,"Terrible user experience, crashed often. Dolor etincidunt velit dolorem sit.",2
+589,email,2025-07-12T11:45:05.454696,"Good value for money, will recommend. Dolore porro ipsum non non numquam sed magnam.",5
+590,email,2025-10-03T06:27:05.454696,"Product is okay, nothing special.",5
+591,social_media,2025-07-29T02:35:05.454696,"Product is okay, nothing special.",1
+592,social_media,2025-09-10T19:36:05.454696,Late delivery and item was damaged. Quiquia neque sed tempora sed neque est est.,3
+593,survey,2025-07-29T13:54:05.454696,Product stopped working within a week. Sit etincidunt velit adipisci sit.,1
+594,social_media,2025-09-13T08:56:05.454696,Very satisfied with the customer service. Quaerat labore quaerat amet.,5
+595,social_media,2025-06-12T20:05:05.454696,"Terrible user experience, crashed often. Tempora etincidunt amet neque dolorem.",3
+596,social_media,2025-08-26T08:25:05.454696,"Great product, loved the experience!!! Tempora tempora sit porro non aliquam.",4
+597,social_media,2025-09-29T13:32:05.454696,Very satisfied with the customer service. Magnam dolorem amet velit labore amet velit dolore.,4
+598,chat,2025-05-16T15:38:05.454696,"Great product, loved the experience. Quisquam neque tempora quaerat ut quaerat numquam.",4
+599,email,2025-08-12T19:30:05.454696,"Good value for money, will recommend. Velit dolorem etincidunt modi.",5
+600,in_app,2025-07-11T18:54:05.454696,Fast delivery and excellent packaging. Dolor eius labore aliquam eius dolore.,5
+601,email,2025-06-25T15:08:05.454696,Product stopped working within a week. Consectetur amet numquam voluptatem amet tempora.,2
+602,email,2025-07-15T16:02:05.454696,"Product is okay, nothing special.",4
+603,survey,2025-05-07T11:04:05.454696,"Average experience, expected some improvements!!!",3
+604,email,2025-08-09T19:09:05.454696,"Great product, loved the experience. Dolor consectetur quiquia ipsum.",5
+605,social_media,2025-10-04T20:17:05.454696,"Good value for money, will recommend. Ipsum porro tempora labore sed voluptatem.",4
+606,email,2025-07-22T13:28:05.454696,Late delivery and item was damaged. Aliquam porro modi quisquam.,2
+607,social_media,2025-05-27T16:52:05.454696,"Good value for money, will recommend. Amet quaerat etincidunt adipisci ut.",4
+608,chat,2025-05-08T12:39:05.454696,Product stopped working within a week. Numquam eius magnam neque.,3
+609,survey,2025-05-27T12:34:05.454696,Product stopped working within a week. Dolor eius tempora ipsum adipisci dolorem est numquam.,3
+610,chat,2025-08-15T11:37:05.454696,"Terrible user experience, crashed often. Sed est consectetur dolore dolorem non aliquam.",1
+611,survey,2025-05-16T19:37:05.454696,"Good value for money, will recommend. Non consectetur porro eius aliquam labore aliquam.",4
+612,survey,2025-05-21T01:51:05.454696,Customer support didn't help at all. Quiquia etincidunt etincidunt etincidunt quaerat.,3
+613,survey,2025-07-18T22:31:05.454696,"Good value for money, will recommend. Magnam neque dolore numquam eius voluptatem.",4
+614,email,2025-08-20T08:25:05.454696,"Average experience, expected some improvements.",3
+615,survey,2025-08-24T20:21:05.454696,Fast delivery and excellent packaging. Sit quiquia tempora velit consectetur non dolor porro.,4
+616,email,2025-08-18T21:52:05.454696,Product stopped working within a week. Amet labore sed dolorem magnam consectetur.,1
+617,chat,2025-07-02T19:45:05.454696,Customer support didn't help at all. Neque quiquia est labore numquam quiquia consectetur.,1
+618,in_app,2025-08-16T18:37:05.454696,Late delivery and item was damaged. Aliquam quisquam consectetur sed.,3
+619,chat,2025-06-01T04:54:05.454696,"Product is okay, nothing special.",5
+620,email,2025-08-30T14:25:05.454696,Very satisfied with the customer service. Numquam porro magnam neque sed tempora est.,4
+621,social_media,2025-06-01T00:10:05.454696,"Great product, loved the experience. Adipisci non velit aliquam voluptatem.",4
+622,social_media,2025-09-20T02:23:05.454696,Fast delivery and excellent packaging. Numquam labore adipisci modi velit voluptatem quiquia.,4
+623,chat,2025-06-22T07:15:05.454696,The app works as intended.,5
+624,email,2025-10-20T04:15:05.454696,Product stopped working within a week. Modi ipsum est porro sit.,3
+625,survey,2025-07-20T20:01:05.454696,Fast delivery and excellent packaging!!! Est sit est aliquam.,4
+626,social_media,2025-08-23T14:29:05.454696,Customer support didn't help at all!!! Aliquam quaerat consectetur consectetur velit quaerat.,1
+627,chat,2025-05-21T12:22:05.454696,"Terrible user experience, crashed often. Quiquia quaerat quisquam quaerat dolore adipisci.",2
+628,email,2025-07-10T02:42:05.454696,"Average experience, expected some improvements.",5
+629,chat,2025-07-25T17:26:05.454696,Late delivery and item was damaged. Quisquam dolorem amet consectetur consectetur.,2
+630,survey,2025-07-29T06:23:05.454696,Very satisfied with the customer service!!! Dolor adipisci quisquam quisquam.,4
+631,email,2025-10-08T19:07:05.454696,Fast delivery and excellent packaging. Dolore aliquam porro consectetur numquam etincidunt voluptatem quiquia.,4
+632,email,2025-05-07T11:42:05.454696,The app works as intended.,4
+633,email,2025-06-29T18:34:05.454696,Product stopped working within a week. Velit velit tempora consectetur consectetur neque etincidunt.,2
+634,social_media,2025-05-25T16:19:05.454696,"Good value for money, will recommend!!! Modi consectetur aliquam dolore velit numquam aliquam numquam.",4
+635,social_media,2025-05-15T16:59:05.454696,Product stopped working within a week. Modi amet modi adipisci ipsum.,1
+636,social_media,2025-08-22T02:49:05.454696,Late delivery and item was damaged. Non tempora labore ipsum magnam.,3
+637,chat,2025-05-19T16:16:05.454696,Customer support didn't help at all. Sed etincidunt non est.,1
+638,in_app,2025-07-07T04:14:05.454696,Late delivery and item was damaged. Dolorem amet dolore quisquam.,3
+639,chat,2025-07-10T17:38:05.454696,Product stopped working within a week. Est voluptatem quiquia eius aliquam consectetur.,3
+640,email,2025-09-01T23:27:05.454696,"Great product, loved the experience. Sed porro neque quisquam dolorem consectetur dolor aliquam.",5
+641,email,2025-07-18T15:00:05.454696,"Average experience, expected some improvements!!!",4
+642,in_app,2025-05-06T21:44:05.454696,The app works as intended.,4
+643,chat,2025-06-02T22:45:05.454696,"Product is okay, nothing special.",4
+644,survey,2025-07-02T06:01:05.454696,Late delivery and item was damaged. Eius adipisci neque modi non dolorem est aliquam.,1
+645,email,2025-09-08T23:14:05.454696,Product stopped working within a week. Quaerat dolore numquam numquam porro.,3
+646,social_media,2025-05-18T17:43:05.454696,"Terrible user experience, crashed often. Dolore non est velit sit quiquia adipisci amet.",1
+647,survey,2025-06-10T04:04:05.454696,"Great product, loved the experience. Adipisci consectetur dolore ut eius velit consectetur.",5
+648,in_app,2025-05-22T04:06:05.454696,"Great product, loved the experience. Adipisci consectetur tempora adipisci.",4
+649,email,2025-07-14T00:38:05.454696,Very satisfied with the customer service. Porro velit quiquia ipsum.,4
+650,in_app,2025-10-15T22:49:05.454696,"Good value for money, will recommend. Non dolorem dolor dolore dolorem.",5
+651,in_app,2025-09-09T13:41:05.454696,The app works as intended.,4
+652,survey,2025-10-14T12:52:05.454696,"Good value for money, will recommend!!! Ipsum dolor neque dolore consectetur velit.",5
+653,chat,2025-10-16T08:03:05.454696,Fast delivery and excellent packaging. Non consectetur consectetur aliquam voluptatem aliquam.,4
+654,social_media,2025-06-06T17:08:05.454696,Fast delivery and excellent packaging. Neque aliquam quaerat porro aliquam consectetur quiquia quaerat.,5
+655,survey,2025-10-14T18:38:05.454696,"Product is okay, nothing special.",5
+656,email,2025-08-28T18:20:05.454696,Customer support didn't help at all. Numquam velit tempora amet quiquia modi adipisci.,3
+657,social_media,2025-10-24T23:08:05.454696,"Product is okay, nothing special.",3
+658,social_media,2025-06-30T23:50:05.454696,Customer support didn't help at all. Non etincidunt porro tempora eius.,3
+659,survey,2025-10-26T04:26:05.454696,"Good value for money, will recommend. Quiquia dolor velit sit dolore ipsum.",5
+660,chat,2025-06-12T21:21:05.454696,The app works as intended.,5
+661,survey,2025-07-22T18:20:05.454696,Fast delivery and excellent packaging. Quisquam tempora quisquam porro.,4
+662,chat,2025-07-28T18:32:05.454696,Very satisfied with the customer service. Quiquia quaerat dolore labore magnam sed labore.,5
+663,email,2025-10-06T10:34:05.454696,Product stopped working within a week. Etincidunt quiquia labore sed quaerat ipsum modi.,1
+664,social_media,2025-07-26T00:46:05.454696,"Product is okay, nothing special.",4
+665,in_app,2025-08-13T10:41:05.454696,"Good value for money, will recommend. Numquam magnam velit labore aliquam est ipsum velit.",4
+666,in_app,2025-10-08T13:38:05.454696,Fast delivery and excellent packaging. Tempora est sed non quiquia voluptatem consectetur modi.,4
+667,chat,2025-10-11T06:45:05.454696,"Product is okay, nothing special!!!",4
+668,in_app,2025-05-05T23:22:05.454696,"Average experience, expected some improvements.",4
+669,chat,2025-10-17T05:16:05.454696,"Great product, loved the experience. Modi modi non quaerat dolor.",4
+670,email,2025-10-13T21:01:05.454696,The app works as intended.,4
+671,social_media,2025-07-10T19:31:05.454696,Very satisfied with the customer service. Quiquia etincidunt etincidunt adipisci dolorem dolore.,5
+672,email,2025-07-19T13:06:05.454696,Very satisfied with the customer service!!! Quiquia quisquam ut non quisquam.,4
+673,in_app,2025-05-17T06:18:05.454696,Product stopped working within a week. Aliquam amet quisquam ipsum quiquia dolore neque.,2
+674,survey,2025-09-19T06:50:05.454696,Customer support didn't help at all. Dolore ipsum sit eius etincidunt quisquam.,3
+675,email,2025-09-29T11:34:05.454696,"Product is okay, nothing special!!!",2
+676,email,2025-07-02T15:44:05.454696,Fast delivery and excellent packaging. Tempora modi non numquam dolorem dolorem porro adipisci.,4
+677,email,2025-10-12T07:32:05.454696,"Product is okay, nothing special.",5
+678,survey,2025-05-30T17:07:05.454696,"Product is okay, nothing special.",5
+679,survey,2025-06-22T22:28:05.454696,Late delivery and item was damaged. Adipisci modi dolor quisquam.,3
+680,survey,2025-10-10T01:14:05.454696,"Product is okay, nothing special!!!",2
+681,in_app,2025-09-05T14:53:05.454696,Very satisfied with the customer service. Modi sit numquam voluptatem.,4
+682,social_media,2025-09-01T10:04:05.454696,"Great product, loved the experience. Amet amet quisquam voluptatem sit dolore etincidunt sed.",4
+683,email,2025-06-09T07:39:05.454696,Late delivery and item was damaged. Quiquia quaerat non ipsum ut ipsum.,1
+684,in_app,2025-08-17T14:54:05.454696,Very satisfied with the customer service. Amet voluptatem neque quaerat dolor dolor.,4
+685,chat,2025-08-26T14:53:05.454696,Product stopped working within a week. Modi labore sed consectetur neque modi etincidunt.,3
+686,chat,2025-08-01T19:27:05.454696,Fast delivery and excellent packaging. Dolore labore quisquam non.,5
+687,email,2025-10-25T08:47:05.454696,Fast delivery and excellent packaging. Quiquia eius magnam etincidunt tempora quisquam.,5
+688,social_media,2025-10-06T01:57:05.454696,"Great product, loved the experience!!! Dolore sed eius aliquam.",5
+689,email,2025-05-28T20:25:05.454696,Very satisfied with the customer service. Dolor dolorem quisquam non quisquam ut dolor est.,4
+690,social_media,2025-10-07T20:51:05.454696,"Good value for money, will recommend. Dolorem est quaerat magnam.",4
+691,social_media,2025-06-05T17:04:05.454696,The app works as intended.,4
+692,email,2025-05-07T08:07:05.454696,Very satisfied with the customer service. Modi neque tempora amet.,4
+693,in_app,2025-06-21T04:23:05.454696,"Terrible user experience, crashed often. Neque quisquam modi sit eius.",3
+694,chat,2025-06-16T07:21:05.454696,"Product is okay, nothing special.",2
+695,in_app,2025-08-21T12:03:05.454696,Late delivery and item was damaged. Numquam quisquam quaerat aliquam velit non quisquam.,2
+696,chat,2025-09-07T08:44:05.454696,"Product is okay, nothing special.",5
+697,social_media,2025-05-10T22:57:05.454696,"Good value for money, will recommend. Tempora aliquam quiquia dolore.",4
+698,survey,2025-10-04T17:18:05.454696,"Great product, loved the experience. Dolore dolorem consectetur etincidunt quiquia quiquia dolorem.",5
+699,in_app,2025-09-20T13:56:05.454696,The app works as intended.,3
+700,chat,2025-06-15T02:36:05.454696,The app works as intended.,4
+701,survey,2025-05-30T21:27:05.454696,Customer support didn't help at all!!! Etincidunt quaerat voluptatem est etincidunt voluptatem.,3
+702,social_media,2025-05-21T07:20:05.454696,Product stopped working within a week. Numquam numquam amet quisquam quaerat aliquam.,1
+703,survey,2025-05-24T05:47:05.454696,Fast delivery and excellent packaging. Adipisci quaerat porro labore quisquam modi.,4
+704,email,2025-09-13T22:54:05.454696,"Good value for money, will recommend. Quisquam quiquia sit ut sed quaerat numquam.",4
+705,survey,2025-05-05T21:06:05.454696,"Good value for money, will recommend. Est dolorem dolorem amet ipsum adipisci sit.",4
+706,email,2025-10-25T04:41:05.454696,"Terrible user experience, crashed often. Modi dolor etincidunt magnam quisquam voluptatem eius porro.",2
+707,social_media,2025-10-26T22:58:05.454696,Product stopped working within a week. Ipsum dolor modi numquam eius tempora eius.,3
+708,in_app,2025-05-26T03:35:05.454696,Customer support didn't help at all. Ipsum modi quaerat ipsum.,1
+709,email,2025-10-14T15:42:05.454696,Very satisfied with the customer service!!! Adipisci modi etincidunt aliquam quisquam numquam.,5
+710,in_app,2025-07-21T19:39:05.454696,Fast delivery and excellent packaging. Magnam quaerat tempora amet numquam non dolor.,5
+711,social_media,2025-09-22T13:58:05.454696,"Terrible user experience, crashed often. Ipsum dolorem aliquam numquam magnam velit neque.",1
+712,social_media,2025-08-03T07:31:05.454696,Customer support didn't help at all. Dolor aliquam labore voluptatem dolore quaerat eius.,2
+713,email,2025-09-10T12:34:05.454696,Fast delivery and excellent packaging. Amet voluptatem quaerat sit adipisci dolorem sed dolore.,5
+714,chat,2025-07-31T05:06:05.454696,"Good value for money, will recommend. Voluptatem magnam etincidunt aliquam etincidunt sit neque quaerat.",5
+715,survey,2025-05-13T19:10:05.454696,Fast delivery and excellent packaging. Numquam sit labore amet.,5
+716,email,2025-10-26T00:06:05.454696,Product stopped working within a week. Numquam amet neque aliquam velit consectetur.,3
+717,survey,2025-06-14T07:13:05.454696,"Good value for money, will recommend. Modi neque porro sed ut dolore ut.",5
+718,chat,2025-08-13T03:30:05.454696,Fast delivery and excellent packaging. Quaerat velit adipisci modi ipsum.,5
+719,email,2025-09-01T03:52:05.454696,Fast delivery and excellent packaging!!! Sit dolore amet labore ipsum amet adipisci.,4
+720,social_media,2025-07-05T05:03:05.454696,Customer support didn't help at all. Ut dolorem neque magnam eius sit.,1
+721,email,2025-09-01T16:20:05.454696,"Product is okay, nothing special.",4
+722,social_media,2025-05-06T21:35:05.454696,Late delivery and item was damaged. Dolore ut quiquia labore etincidunt.,1
+723,social_media,2025-09-02T05:17:05.454696,"Great product, loved the experience!!! Dolor modi numquam labore.",5
+724,chat,2025-09-08T04:01:05.454696,Fast delivery and excellent packaging. Ipsum quaerat modi porro.,5
+725,email,2025-09-09T23:37:05.454696,The app works as intended.,5
+726,survey,2025-07-22T17:10:05.454696,"Terrible user experience, crashed often. Labore porro porro quisquam sit neque.",1
+727,email,2025-07-21T13:19:05.454696,"Great product, loved the experience!!! Velit dolor consectetur labore.",4
+728,survey,2025-06-22T05:01:05.454696,Very satisfied with the customer service. Magnam quiquia consectetur ipsum.,4
+729,social_media,2025-08-25T06:42:05.454696,"Good value for money, will recommend. Ut magnam dolore voluptatem labore voluptatem sit amet.",5
+730,in_app,2025-05-18T16:45:05.454696,"Great product, loved the experience. Dolor consectetur non adipisci quiquia eius velit.",5
+731,email,2025-05-29T19:50:05.454696,"Terrible user experience, crashed often. Velit magnam aliquam consectetur ipsum.",3
+732,social_media,2025-09-12T15:14:05.454696,Product stopped working within a week. Dolorem sed quaerat quisquam etincidunt sed etincidunt.,2
+733,email,2025-05-21T15:19:05.454696,"Average experience, expected some improvements.",2
+734,survey,2025-09-18T20:40:05.454696,Customer support didn't help at all. Quiquia quiquia quiquia consectetur dolor.,2
+735,survey,2025-10-07T18:48:05.454696,Fast delivery and excellent packaging. Voluptatem amet etincidunt ipsum quiquia.,4
+736,survey,2025-08-11T12:37:05.454696,"Good value for money, will recommend. Neque quisquam non dolorem.",5
+737,email,2025-07-27T03:24:05.454696,"Terrible user experience, crashed often!!! Modi modi tempora sed quiquia.",1
+738,chat,2025-10-25T10:39:05.454696,Product stopped working within a week. Dolorem voluptatem tempora labore voluptatem velit magnam.,3
+739,social_media,2025-07-01T05:18:05.454696,"Great product, loved the experience. Etincidunt porro sit tempora.",5
+740,in_app,2025-05-17T08:30:05.454696,Fast delivery and excellent packaging. Voluptatem eius tempora consectetur etincidunt dolore.,5
+741,email,2025-06-28T10:15:05.454696,Customer support didn't help at all. Non quiquia ut labore non velit adipisci.,3
+742,survey,2025-05-22T22:16:05.454696,Late delivery and item was damaged. Porro est sit aliquam eius.,1
+743,email,2025-05-04T11:51:05.454696,Product stopped working within a week!!! Tempora magnam dolorem labore.,3
+744,chat,2025-07-28T22:45:05.454696,Very satisfied with the customer service. Est labore voluptatem dolorem sit eius porro sed.,5
+745,chat,2025-10-06T06:54:05.454696,"Great product, loved the experience. Ut labore numquam ipsum dolore.",4
+746,social_media,2025-10-16T12:45:05.454696,"Product is okay, nothing special.",3
+747,chat,2025-05-12T04:50:05.454696,Late delivery and item was damaged. Adipisci quisquam numquam dolor quisquam.,2
+748,chat,2025-10-13T23:16:05.454696,Very satisfied with the customer service. Consectetur dolore sed amet aliquam eius.,4
+749,social_media,2025-08-06T08:29:05.454696,"Good value for money, will recommend. Porro etincidunt est dolorem neque.",4
+750,email,2025-10-11T00:38:05.454696,"Product is okay, nothing special!!!",3
+751,chat,2025-09-15T02:14:05.454696,"Product is okay, nothing special.",4
+752,social_media,2025-08-30T18:11:05.454696,"Great product, loved the experience. Labore neque quisquam ut.",5
+753,survey,2025-05-18T21:17:05.454696,"Terrible user experience, crashed often!!! Porro amet voluptatem est modi adipisci quaerat.",3
+754,social_media,2025-07-22T20:22:05.454696,"Terrible user experience, crashed often. Velit velit non adipisci ut.",3
+755,social_media,2025-10-12T10:21:05.454696,Customer support didn't help at all. Eius ut ipsum labore.,1
+756,chat,2025-10-17T19:41:05.454696,Very satisfied with the customer service. Est neque tempora est magnam velit dolor dolore.,4
+757,chat,2025-06-19T09:55:05.454696,Product stopped working within a week. Aliquam non porro sed sed numquam.,2
+758,in_app,2025-09-10T01:50:05.454696,"Average experience, expected some improvements.",3
+759,social_media,2025-10-10T07:33:05.454696,Product stopped working within a week. Aliquam dolorem sit ipsum modi tempora quaerat quaerat.,1
+760,social_media,2025-06-17T18:20:05.454696,Product stopped working within a week. Quiquia neque dolorem velit ut labore quisquam aliquam.,3
+761,chat,2025-09-24T04:54:05.454696,"Great product, loved the experience. Ut dolore labore quaerat quiquia velit aliquam numquam.",5
+762,social_media,2025-08-21T10:27:05.454696,"Average experience, expected some improvements.",5
+763,in_app,2025-08-18T10:47:05.454696,"Average experience, expected some improvements.",3
+764,social_media,2025-08-22T05:11:05.454696,Customer support didn't help at all. Non quisquam tempora quaerat amet amet numquam.,1
+765,social_media,2025-10-01T09:28:05.454696,"Terrible user experience, crashed often. Eius ipsum consectetur aliquam numquam est adipisci tempora.",3
+766,in_app,2025-05-14T16:37:05.454696,"Terrible user experience, crashed often. Voluptatem ipsum porro ut etincidunt consectetur aliquam porro.",1
+767,email,2025-07-08T17:16:05.454696,"Terrible user experience, crashed often. Quisquam quiquia numquam etincidunt quiquia velit.",1
+768,in_app,2025-05-17T01:14:05.454696,"Great product, loved the experience. Voluptatem sed etincidunt tempora velit tempora labore.",4
+769,social_media,2025-08-11T00:13:05.454696,"Great product, loved the experience!!! Sed velit consectetur aliquam labore.",4
+770,email,2025-10-02T15:48:05.454696,"Great product, loved the experience. Velit non voluptatem eius neque.",4
+771,email,2025-06-01T16:56:05.454696,Customer support didn't help at all. Amet neque magnam magnam.,3
+772,in_app,2025-06-21T12:57:05.454696,Product stopped working within a week. Dolorem sed modi dolorem ipsum.,1
+773,chat,2025-10-14T20:39:05.454696,Very satisfied with the customer service. Consectetur ut adipisci modi etincidunt porro ipsum.,5
+774,in_app,2025-09-13T01:12:05.454696,"Average experience, expected some improvements.",3
+775,chat,2025-10-27T23:18:05.454696,Customer support didn't help at all!!! Dolor consectetur non non quaerat adipisci tempora.,1
+776,email,2025-05-07T23:10:05.454696,Product stopped working within a week!!! Etincidunt quaerat quiquia consectetur tempora dolor.,3
+777,in_app,2025-06-11T16:58:05.454696,"Product is okay, nothing special.",1
+778,email,2025-10-13T16:41:05.454696,Late delivery and item was damaged. Est sit eius dolore magnam dolore quiquia.,1
+779,email,2025-10-16T18:08:05.454696,"Product is okay, nothing special.",5
+780,survey,2025-09-10T04:43:05.454696,"Good value for money, will recommend. Etincidunt magnam etincidunt ut dolorem.",5
+781,chat,2025-10-21T18:12:05.454696,The app works as intended.,4
+782,survey,2025-06-12T23:00:05.454696,"Average experience, expected some improvements.",3
+783,social_media,2025-05-18T02:53:05.454696,Customer support didn't help at all. Adipisci tempora magnam aliquam sit quiquia.,3
+784,survey,2025-10-06T23:33:05.454696,Fast delivery and excellent packaging!!! Sit dolorem est quisquam dolor non sit.,5
+785,in_app,2025-08-04T19:19:05.454696,"Good value for money, will recommend. Voluptatem aliquam neque eius velit.",4
+786,chat,2025-07-13T22:49:05.454696,Very satisfied with the customer service. Est labore dolorem velit dolore sit magnam.,5
+787,chat,2025-09-28T05:41:05.454696,Late delivery and item was damaged. Magnam aliquam consectetur etincidunt adipisci quisquam.,3
+788,social_media,2025-07-04T16:05:05.454696,The app works as intended.,1
+789,social_media,2025-05-04T00:45:05.454696,Very satisfied with the customer service. Etincidunt porro porro est consectetur numquam.,5
+790,email,2025-09-08T16:22:05.454696,Product stopped working within a week. Numquam adipisci amet velit dolorem magnam dolorem numquam.,3
+791,social_media,2025-05-20T12:08:05.454696,"Terrible user experience, crashed often. Velit tempora magnam sed.",3
+792,in_app,2025-07-05T14:42:05.454696,Product stopped working within a week!!! Velit quiquia sit magnam.,3
+793,chat,2025-06-12T01:01:05.454696,Very satisfied with the customer service. Adipisci non adipisci quiquia.,4
+794,in_app,2025-05-29T10:22:05.454696,Customer support didn't help at all. Magnam dolorem dolore neque.,2
+795,social_media,2025-05-06T08:37:05.454696,Fast delivery and excellent packaging. Ipsum ut quiquia dolore dolore magnam.,4
+796,email,2025-09-27T16:51:05.454696,"Great product, loved the experience. Aliquam aliquam ut modi adipisci ut.",5
+797,social_media,2025-06-22T15:40:05.454696,The app works as intended!!!,5
+798,chat,2025-08-06T07:29:05.454696,"Average experience, expected some improvements.",3
+799,social_media,2025-09-07T13:57:05.454696,"Good value for money, will recommend. Quisquam neque eius eius modi.",5
+800,social_media,2025-07-16T16:28:05.454696,"Terrible user experience, crashed often. Aliquam consectetur etincidunt ut quiquia.",2
+801,social_media,2025-08-07T01:09:05.454696,Fast delivery and excellent packaging. Adipisci ipsum sit sit.,4
+802,social_media,2025-07-01T01:12:05.454696,"Great product, loved the experience. Labore labore voluptatem sed quaerat etincidunt tempora non.",4
+803,survey,2025-07-29T06:36:05.454696,Fast delivery and excellent packaging. Quaerat amet dolor quisquam ipsum tempora adipisci.,5
+804,survey,2025-10-19T07:51:05.454696,"Good value for money, will recommend. Tempora magnam quiquia tempora amet.",4
+805,email,2025-07-25T14:48:05.454696,"Terrible user experience, crashed often. Neque quaerat sed aliquam etincidunt.",3
+806,chat,2025-05-31T06:45:05.454696,Fast delivery and excellent packaging. Modi magnam dolorem quisquam dolorem.,4
+807,in_app,2025-08-12T02:48:05.454696,"Terrible user experience, crashed often. Modi modi amet non.",3
+808,chat,2025-08-14T10:51:05.454696,Product stopped working within a week. Labore dolorem ut labore ut aliquam voluptatem.,3
+809,email,2025-07-21T12:53:05.454696,"Terrible user experience, crashed often. Ipsum adipisci velit quisquam sed eius quisquam.",3
+810,in_app,2025-10-14T13:37:05.454696,"Product is okay, nothing special.",4
+811,chat,2025-07-20T18:06:05.454696,Fast delivery and excellent packaging. Quisquam etincidunt quiquia numquam.,4
+812,survey,2025-07-17T05:31:05.454696,"Terrible user experience, crashed often. Dolor quiquia velit ut.",3
+813,chat,2025-05-27T12:59:05.454696,Fast delivery and excellent packaging. Sit non velit eius ut etincidunt.,5
+814,in_app,2025-07-30T06:17:05.454696,"Good value for money, will recommend. Labore dolorem sit dolore amet tempora.",4
+815,social_media,2025-07-30T17:17:05.454696,Very satisfied with the customer service. Neque quaerat amet porro numquam.,4
+816,email,2025-07-30T00:36:05.454696,"Product is okay, nothing special.",4
+817,email,2025-06-21T01:40:05.454696,"Good value for money, will recommend. Dolor velit ut magnam dolor.",4
+818,chat,2025-08-15T05:07:05.454696,"Terrible user experience, crashed often!!! Voluptatem est modi ut.",2
+819,email,2025-08-04T14:51:05.454696,"Great product, loved the experience. Etincidunt aliquam labore ut velit porro dolor dolore.",4
+820,email,2025-09-12T04:23:05.454696,"Terrible user experience, crashed often. Neque porro ipsum est quisquam sed magnam.",2
+821,survey,2025-09-16T22:30:05.454696,"Good value for money, will recommend. Numquam neque quisquam ut.",5
+822,survey,2025-05-15T12:01:05.454696,Product stopped working within a week!!! Consectetur non quiquia aliquam dolor tempora.,2
+823,social_media,2025-06-09T07:51:05.454696,"Great product, loved the experience. Sit dolorem dolor adipisci.",4
+824,email,2025-09-21T11:49:05.454696,"Great product, loved the experience. Etincidunt quaerat numquam quisquam.",4
+825,survey,2025-06-06T07:58:05.454696,Late delivery and item was damaged. Dolor adipisci quaerat quaerat labore est neque.,3
+826,email,2025-09-06T14:39:05.454696,Fast delivery and excellent packaging. Sit aliquam velit voluptatem quaerat porro dolore.,5
+827,social_media,2025-09-18T10:50:05.454696,Late delivery and item was damaged. Quaerat ut tempora est est.,3
+828,social_media,2025-07-10T19:16:05.454696,"Product is okay, nothing special.",4
+829,social_media,2025-09-02T07:35:05.454696,Fast delivery and excellent packaging!!! Dolore labore modi amet est adipisci.,4
+830,chat,2025-06-23T10:08:05.454696,Customer support didn't help at all. Etincidunt magnam quisquam aliquam.,1
+831,email,2025-06-06T13:59:05.454696,Fast delivery and excellent packaging!!! Consectetur quiquia quaerat tempora numquam ipsum non.,5
+832,email,2025-08-13T14:38:05.454696,Fast delivery and excellent packaging!!! Magnam non quiquia labore non quiquia sit.,5
+833,in_app,2025-08-24T22:52:05.454696,Fast delivery and excellent packaging!!! Adipisci quisquam magnam quiquia ipsum est aliquam.,4
+834,survey,2025-10-07T19:25:05.454696,"Good value for money, will recommend. Tempora adipisci aliquam neque sit dolor dolore.",4
+835,chat,2025-07-22T07:29:05.454696,Late delivery and item was damaged. Dolorem eius labore eius consectetur etincidunt.,1
+836,email,2025-05-05T06:29:05.454696,Fast delivery and excellent packaging. Quaerat quisquam labore sit.,5
+837,social_media,2025-05-27T07:32:05.454696,"Great product, loved the experience. Amet modi ut magnam.",4
+838,email,2025-05-16T19:34:05.454696,"Good value for money, will recommend. Amet etincidunt magnam modi consectetur.",5
+839,chat,2025-05-22T13:37:05.454696,Very satisfied with the customer service. Quaerat velit quaerat consectetur quaerat aliquam.,4
+840,in_app,2025-05-26T21:26:05.454696,"Terrible user experience, crashed often. Labore numquam eius velit.",3
+841,social_media,2025-08-21T20:17:05.454696,Fast delivery and excellent packaging. Aliquam non dolorem labore ut magnam dolorem labore.,5
+842,email,2025-08-14T14:30:05.454696,"Product is okay, nothing special.",5
+843,in_app,2025-08-13T01:01:05.454696,"Good value for money, will recommend. Non quisquam aliquam dolore etincidunt.",5
+844,email,2025-05-13T22:06:05.454696,Late delivery and item was damaged. Dolor voluptatem quaerat velit neque.,1
+845,social_media,2025-06-30T18:10:05.454696,Fast delivery and excellent packaging. Magnam ipsum non dolor.,5
+846,email,2025-08-24T09:22:05.454696,Customer support didn't help at all. Voluptatem neque labore aliquam dolor neque neque.,3
+847,email,2025-06-18T09:47:05.454696,Late delivery and item was damaged. Est non ipsum quisquam.,1
+848,in_app,2025-08-22T08:33:05.454696,The app works as intended.,5
+849,in_app,2025-09-21T08:07:05.454696,"Good value for money, will recommend. Etincidunt tempora dolor neque etincidunt dolorem.",4
+850,survey,2025-09-28T08:14:05.454696,Very satisfied with the customer service!!! Est adipisci etincidunt est ut etincidunt dolorem.,4
+851,in_app,2025-06-25T16:46:05.454696,Customer support didn't help at all. Numquam sed voluptatem eius.,2
+852,email,2025-07-29T00:11:05.454696,"Average experience, expected some improvements.",3
+853,chat,2025-05-28T21:01:05.454696,"Great product, loved the experience. Ipsum numquam numquam ipsum aliquam voluptatem.",5
+854,chat,2025-05-31T23:48:05.454696,Very satisfied with the customer service!!! Ipsum ipsum non consectetur quaerat.,5
+855,social_media,2025-07-27T08:12:05.454696,Fast delivery and excellent packaging. Dolorem ut porro non tempora ut aliquam numquam.,4
+856,in_app,2025-08-16T21:08:05.454696,Customer support didn't help at all. Quiquia est eius ut quaerat numquam.,3
+857,social_media,2025-08-20T15:57:05.454696,"Great product, loved the experience. Est non ut voluptatem velit dolor.",4
+858,in_app,2025-08-16T16:58:05.454696,Very satisfied with the customer service. Consectetur consectetur voluptatem ipsum.,5
+859,chat,2025-09-14T07:41:05.454696,Very satisfied with the customer service!!! Modi numquam neque porro sed dolor dolorem dolor.,4
+860,social_media,2025-05-22T03:40:05.454696,"Terrible user experience, crashed often. Est dolorem non magnam dolor.",3
+861,email,2025-08-18T08:57:05.454696,Very satisfied with the customer service. Adipisci modi est porro.,5
+862,survey,2025-05-14T15:20:05.454696,Customer support didn't help at all. Consectetur aliquam dolor tempora tempora sed magnam quaerat.,3
+863,survey,2025-05-08T00:37:05.454696,"Good value for money, will recommend!!! Modi numquam magnam aliquam eius amet etincidunt.",4
+864,in_app,2025-06-11T18:46:05.454696,"Great product, loved the experience. Magnam dolore modi non quaerat dolore magnam.",5
+865,email,2025-05-18T22:06:05.454696,Very satisfied with the customer service. Etincidunt modi quisquam dolorem aliquam.,5
+866,chat,2025-05-27T23:15:05.454696,"Terrible user experience, crashed often. Sit amet dolorem magnam dolorem.",3
+867,social_media,2025-09-12T05:25:05.454696,"Good value for money, will recommend. Velit dolore adipisci velit.",5
+868,chat,2025-09-06T13:28:05.454696,"Terrible user experience, crashed often. Non etincidunt ut est non quisquam dolor.",2
+869,survey,2025-09-03T18:53:05.454696,The app works as intended!!!,4
+870,email,2025-09-02T21:11:05.454696,Fast delivery and excellent packaging!!! Numquam neque magnam voluptatem adipisci porro quaerat velit.,4
+871,survey,2025-07-31T14:24:05.454696,Very satisfied with the customer service. Quiquia quiquia adipisci sed neque dolor.,4
+872,email,2025-09-15T12:27:05.454696,"Average experience, expected some improvements.",4
+873,survey,2025-05-20T19:40:05.454696,Fast delivery and excellent packaging. Non neque velit neque consectetur.,5
+874,in_app,2025-08-26T18:09:05.454696,Very satisfied with the customer service. Dolore etincidunt ut numquam.,5
+875,survey,2025-08-26T17:19:05.454696,"Average experience, expected some improvements.",1
+876,email,2025-09-11T08:12:05.454696,Customer support didn't help at all. Quisquam dolore sit dolor dolor.,3
+877,email,2025-05-11T04:05:05.454696,"Average experience, expected some improvements.",3
+878,in_app,2025-08-28T10:37:05.454696,The app works as intended.,2
+879,social_media,2025-09-14T16:35:05.454696,Late delivery and item was damaged. Dolore quiquia porro non dolorem dolore voluptatem.,3
+880,social_media,2025-07-02T12:27:05.454696,"Terrible user experience, crashed often. Ut numquam voluptatem eius sed.",2
+881,social_media,2025-08-04T18:04:05.454696,Fast delivery and excellent packaging!!! Modi quaerat sed velit labore porro modi.,5
+882,email,2025-05-09T17:07:05.454696,"Great product, loved the experience. Labore dolorem magnam dolor.",4
+883,chat,2025-06-13T08:35:05.454696,"Great product, loved the experience. Quisquam adipisci non eius.",5
+884,in_app,2025-10-21T03:26:05.454696,Customer support didn't help at all. Quaerat aliquam aliquam numquam consectetur eius magnam.,1
+885,chat,2025-09-20T02:39:05.454696,"Good value for money, will recommend. Dolor modi ipsum magnam porro sit dolore non.",5
+886,chat,2025-08-30T11:24:05.454696,"Great product, loved the experience. Ipsum etincidunt etincidunt labore modi.",5
+887,email,2025-06-17T06:59:05.454696,"Great product, loved the experience. Consectetur sed eius non quiquia numquam.",4
+888,social_media,2025-05-15T04:12:05.454696,"Great product, loved the experience. Labore est sit magnam.",5
+889,in_app,2025-06-13T06:32:05.454696,"Great product, loved the experience. Adipisci numquam sed velit.",5
+890,email,2025-08-29T18:47:05.454696,Product stopped working within a week. Dolor modi quisquam etincidunt eius dolor numquam non.,3
+891,social_media,2025-05-21T11:48:05.454696,The app works as intended.,2
+892,email,2025-06-27T05:19:05.454696,The app works as intended.,5
+893,email,2025-10-22T13:28:05.454696,"Good value for money, will recommend. Quiquia consectetur est sed adipisci neque adipisci quiquia.",5
+894,chat,2025-05-13T19:44:05.454696,Late delivery and item was damaged!!! Porro quisquam ipsum modi etincidunt quiquia voluptatem.,1
+895,survey,2025-09-15T05:25:05.454696,Fast delivery and excellent packaging!!! Aliquam dolore quisquam aliquam.,5
+896,email,2025-10-18T23:55:05.454696,Customer support didn't help at all. Non etincidunt labore modi consectetur ipsum magnam porro.,1
+897,in_app,2025-10-05T15:13:05.454696,"Good value for money, will recommend. Non ut dolor consectetur quisquam aliquam quaerat dolore.",5
+898,social_media,2025-08-07T03:05:05.454696,Late delivery and item was damaged. Labore numquam dolorem adipisci ut quiquia.,2
+899,email,2025-10-28T22:12:05.454696,"Product is okay, nothing special.",3
+900,chat,2025-06-18T05:29:05.454696,"Good value for money, will recommend. Non amet tempora modi voluptatem.",4
+901,chat,2025-05-10T06:39:05.454696,Fast delivery and excellent packaging. Aliquam labore dolorem magnam.,4
+902,survey,2025-06-29T21:55:05.454696,Customer support didn't help at all. Sit est dolorem dolore.,3
+903,in_app,2025-09-21T18:52:05.454696,"Product is okay, nothing special!!!",4
+904,social_media,2025-10-25T14:46:05.454696,"Terrible user experience, crashed often. Tempora labore quisquam dolor quiquia modi etincidunt adipisci.",1
+905,email,2025-07-27T00:28:05.454696,"Great product, loved the experience. Modi quisquam consectetur sed porro.",5
+906,chat,2025-10-06T09:28:05.454696,"Great product, loved the experience!!! Eius quiquia consectetur magnam porro consectetur velit magnam.",4
+907,in_app,2025-08-19T16:27:05.454696,Product stopped working within a week. Modi sit porro ut velit modi numquam.,2
+908,in_app,2025-09-24T11:33:05.454696,Late delivery and item was damaged. Dolorem ut dolore dolor consectetur eius.,2
+909,in_app,2025-09-06T17:30:05.454696,Customer support didn't help at all. Sed numquam magnam labore adipisci.,1
+910,social_media,2025-09-13T07:37:05.454696,Product stopped working within a week. Adipisci adipisci magnam est est labore etincidunt.,3
+911,email,2025-10-07T13:16:05.454696,"Good value for money, will recommend. Quisquam tempora tempora ut.",5
+912,in_app,2025-08-09T20:47:05.454696,"Average experience, expected some improvements.",5
+913,email,2025-09-20T06:15:05.454696,Very satisfied with the customer service!!! Est tempora sit quiquia dolorem.,5
+914,survey,2025-08-19T20:28:05.454696,"Terrible user experience, crashed often. Ut modi modi adipisci etincidunt non velit dolor.",3
+915,email,2025-06-04T18:35:05.454696,"Great product, loved the experience. Magnam consectetur voluptatem porro porro quiquia quisquam numquam.",5
+916,chat,2025-08-09T06:36:05.454696,"Great product, loved the experience. Labore ut dolor dolorem porro numquam.",5
+917,email,2025-07-01T13:41:05.454696,"Good value for money, will recommend. Tempora sed consectetur dolore amet neque consectetur.",4
+918,social_media,2025-09-26T06:20:05.454696,"Good value for money, will recommend. Etincidunt consectetur labore est velit magnam porro amet.",5
+919,survey,2025-06-29T04:34:05.454696,Product stopped working within a week. Voluptatem numquam porro quaerat etincidunt amet adipisci tempora.,3
+920,survey,2025-07-28T14:43:05.454696,The app works as intended.,3
+921,email,2025-05-28T00:54:05.454696,Late delivery and item was damaged. Sed sed sit quiquia.,3
+922,survey,2025-08-04T11:26:05.454696,Product stopped working within a week!!! Porro magnam porro modi labore dolorem labore eius.,3
+923,chat,2025-08-10T11:40:05.454696,"Great product, loved the experience. Velit dolorem quisquam numquam est dolor.",4
+924,in_app,2025-05-20T01:25:05.454696,Late delivery and item was damaged. Modi est porro dolor sed magnam tempora tempora.,3
+925,social_media,2025-07-30T12:27:05.454696,Fast delivery and excellent packaging. Aliquam eius sed aliquam voluptatem quaerat.,5
+926,survey,2025-10-29T15:47:05.454696,Fast delivery and excellent packaging. Sit aliquam ipsum non sit eius eius.,4
+927,email,2025-06-25T15:17:05.454696,"Good value for money, will recommend. Dolorem consectetur modi etincidunt aliquam neque quiquia.",4
+928,social_media,2025-10-07T02:12:05.454696,Customer support didn't help at all. Est tempora quiquia modi consectetur.,1
+929,in_app,2025-09-23T03:41:05.454696,Fast delivery and excellent packaging!!! Dolore labore velit neque dolorem numquam dolor.,4
+930,in_app,2025-09-24T16:54:05.454696,Fast delivery and excellent packaging. Porro velit porro voluptatem.,5
+931,chat,2025-07-08T03:15:05.454696,Very satisfied with the customer service. Quisquam eius voluptatem modi dolor.,4
+932,in_app,2025-09-19T03:30:05.454696,"Great product, loved the experience. Porro dolorem porro ut voluptatem aliquam dolorem.",4
+933,chat,2025-07-31T18:39:05.454696,Product stopped working within a week. Est magnam sit voluptatem ut neque neque magnam.,2
+934,survey,2025-09-11T03:47:05.454696,"Terrible user experience, crashed often!!! Aliquam numquam adipisci numquam modi dolor ipsum.",1
+935,social_media,2025-06-04T03:04:05.454696,Late delivery and item was damaged. Non tempora tempora eius.,3
+936,in_app,2025-05-03T22:35:05.454696,"Good value for money, will recommend. Consectetur adipisci aliquam aliquam eius ipsum.",5
+937,survey,2025-05-04T11:27:05.454696,"Average experience, expected some improvements.",1
+938,in_app,2025-05-20T21:27:05.454696,Fast delivery and excellent packaging!!! Consectetur dolor modi dolore neque voluptatem.,4
+939,social_media,2025-09-08T11:32:05.454696,Fast delivery and excellent packaging. Est numquam dolor est aliquam aliquam.,4
+940,social_media,2025-08-19T17:44:05.454696,"Product is okay, nothing special.",4
+941,in_app,2025-07-23T02:00:05.454696,Product stopped working within a week. Dolorem voluptatem aliquam dolor porro neque magnam non.,3
+942,email,2025-06-01T23:22:05.454696,Very satisfied with the customer service. Eius adipisci etincidunt porro dolorem numquam.,4
+943,social_media,2025-05-10T09:48:05.454696,Customer support didn't help at all!!! Adipisci adipisci etincidunt adipisci.,1
+944,email,2025-06-26T00:58:05.454696,"Great product, loved the experience. Tempora sed consectetur quisquam modi ipsum eius sit.",4
+945,survey,2025-06-08T16:24:05.454696,The app works as intended.,3
+946,email,2025-06-19T21:00:05.454696,"Great product, loved the experience. Adipisci sed sit ut sed quiquia.",5
+947,email,2025-09-22T10:46:05.454696,Very satisfied with the customer service. Est velit magnam consectetur labore ipsum amet labore.,4
+948,survey,2025-05-27T08:18:05.454696,"Great product, loved the experience. Velit labore etincidunt quiquia porro dolor voluptatem.",4
+949,social_media,2025-10-23T21:24:05.454696,"Average experience, expected some improvements.",3
+950,email,2025-07-29T22:20:05.454696,Very satisfied with the customer service. Magnam non adipisci adipisci.,4
+951,in_app,2025-05-09T23:58:05.454696,Customer support didn't help at all. Consectetur tempora neque velit aliquam.,3
+952,email,2025-06-03T16:51:05.454696,"Terrible user experience, crashed often. Adipisci numquam magnam sed.",3
+953,social_media,2025-09-30T10:04:05.454696,Product stopped working within a week. Aliquam etincidunt ipsum etincidunt sed.,1
+954,social_media,2025-05-10T05:11:05.454696,"Good value for money, will recommend. Adipisci modi aliquam velit sed.",4
+955,chat,2025-10-16T04:58:05.454696,"Good value for money, will recommend. Quaerat dolore dolor eius modi eius.",4
+956,social_media,2025-05-06T03:26:05.454696,Very satisfied with the customer service. Dolorem non sed quisquam dolorem quaerat.,4
+957,social_media,2025-08-03T23:53:05.454696,Fast delivery and excellent packaging. Sed etincidunt ipsum tempora est dolore quiquia adipisci.,4
+958,social_media,2025-06-03T22:42:05.454696,Very satisfied with the customer service. Adipisci sed porro quisquam consectetur.,5
+959,chat,2025-07-03T12:15:05.454696,Customer support didn't help at all. Quiquia tempora aliquam aliquam aliquam sit quaerat adipisci.,3
+960,survey,2025-10-13T17:31:05.454696,"Product is okay, nothing special.",3
+961,chat,2025-06-26T03:48:05.454696,The app works as intended.,3
+962,social_media,2025-08-11T16:22:05.454696,"Product is okay, nothing special.",5
+963,email,2025-07-07T23:39:05.454696,"Product is okay, nothing special.",3
+964,chat,2025-06-11T00:04:05.454696,Fast delivery and excellent packaging. Dolore velit voluptatem numquam sed magnam.,4
+965,survey,2025-07-18T23:29:05.454696,"Product is okay, nothing special!!!",3
+966,social_media,2025-06-24T04:58:05.454696,Customer support didn't help at all. Magnam quiquia magnam est aliquam modi quaerat eius.,3
+967,survey,2025-05-19T05:02:05.454696,"Great product, loved the experience!!! Numquam magnam quisquam voluptatem.",5
+968,social_media,2025-06-15T17:22:05.454696,Very satisfied with the customer service. Sed quiquia labore magnam quiquia aliquam sit.,4
+969,social_media,2025-08-31T16:21:05.454696,Fast delivery and excellent packaging. Sed modi voluptatem porro sit dolore porro.,4
+970,survey,2025-08-10T05:31:05.454696,Fast delivery and excellent packaging. Porro numquam ut non neque non.,4
+971,in_app,2025-07-29T07:21:05.454696,Fast delivery and excellent packaging!!! Quisquam sit adipisci numquam.,5
+972,survey,2025-07-30T18:31:05.454696,"Good value for money, will recommend. Tempora non tempora magnam modi.",4
+973,email,2025-06-27T07:16:05.454696,"Great product, loved the experience. Voluptatem non dolor ipsum modi.",5
+974,chat,2025-08-15T11:54:05.454696,"Product is okay, nothing special.",4
+975,in_app,2025-08-12T11:24:05.454696,The app works as intended.,4
+976,email,2025-10-07T05:33:05.454696,Fast delivery and excellent packaging!!! Dolore magnam dolorem ut non dolore non.,5
+977,social_media,2025-10-23T16:59:05.454696,Very satisfied with the customer service. Tempora quiquia sed etincidunt porro labore consectetur non.,5
+978,survey,2025-06-26T02:46:05.454696,Very satisfied with the customer service. Quisquam quisquam numquam quaerat.,5
+979,chat,2025-07-08T08:05:05.454696,Late delivery and item was damaged. Magnam magnam numquam amet non.,3
+980,survey,2025-07-08T08:23:05.454696,Fast delivery and excellent packaging. Velit numquam quisquam ipsum magnam quaerat porro.,5
+981,chat,2025-05-12T03:58:05.454696,"Product is okay, nothing special.",4
+982,survey,2025-09-22T15:09:05.454696,Product stopped working within a week. Quisquam aliquam adipisci dolor dolorem.,1
+983,social_media,2025-08-22T15:55:05.454696,Customer support didn't help at all. Eius amet dolore quisquam modi.,2
+984,social_media,2025-09-30T14:19:05.454696,Very satisfied with the customer service. Quaerat neque tempora sit non.,4
+985,chat,2025-10-14T23:04:05.454696,"Terrible user experience, crashed often. Magnam sed dolore sed.",3
+986,social_media,2025-09-27T20:44:05.454696,"Great product, loved the experience. Magnam quisquam velit dolor sed.",4
+987,social_media,2025-08-09T16:41:05.454696,"Average experience, expected some improvements.",2
+988,social_media,2025-08-16T07:57:05.454696,Very satisfied with the customer service. Porro dolore voluptatem etincidunt quiquia etincidunt adipisci.,4
+989,social_media,2025-10-05T19:27:05.454696,Customer support didn't help at all. Sed non dolore ipsum numquam est modi porro.,3
+990,in_app,2025-10-12T19:03:05.454696,"Great product, loved the experience. Dolor numquam labore amet voluptatem quiquia quisquam.",5
+991,social_media,2025-10-12T05:30:05.454696,"Average experience, expected some improvements.",4
+992,survey,2025-07-08T03:20:05.454696,"Product is okay, nothing special.",4
+993,chat,2025-09-14T11:55:05.454696,Fast delivery and excellent packaging. Adipisci est amet voluptatem tempora sit.,4
+994,chat,2025-06-23T18:45:05.454696,"Good value for money, will recommend. Adipisci neque sit neque dolor.",4
+995,social_media,2025-09-11T23:27:05.454696,"Average experience, expected some improvements.",3
+996,survey,2025-09-27T14:20:05.454696,"Great product, loved the experience. Dolor dolor est eius tempora sed modi.",4
+997,in_app,2025-06-17T23:18:05.454696,Late delivery and item was damaged!!! Est magnam ut numquam ipsum.,3
+998,social_media,2025-10-20T08:04:05.454696,Customer support didn't help at all. Quaerat numquam labore etincidunt modi voluptatem.,3
+999,social_media,2025-06-08T23:29:05.454696,Very satisfied with the customer service. Dolor ut dolor tempora magnam voluptatem.,4
+1000,survey,2025-07-04T03:32:05.454696,Fast delivery and excellent packaging!!! Modi dolorem eius quisquam quiquia etincidunt quiquia est.,4
+1001,survey,2025-08-12T06:01:05.454696,The app works as intended.,5
+1002,social_media,2025-10-22T20:07:05.454696,"Good value for money, will recommend. Amet magnam quiquia amet etincidunt ipsum est porro.",4
+1003,in_app,2025-06-17T21:09:05.454696,"Average experience, expected some improvements.",5
+1004,chat,2025-09-05T01:41:05.454696,"Good value for money, will recommend. Etincidunt etincidunt sit quisquam eius.",5
+1005,survey,2025-07-23T16:36:05.454696,Customer support didn't help at all. Quisquam porro neque labore magnam neque sed.,1
+1006,chat,2025-06-01T03:45:05.454696,Product stopped working within a week!!! Amet dolorem sed quaerat adipisci consectetur dolorem.,1
+1007,social_media,2025-07-14T05:46:05.454696,Very satisfied with the customer service. Sit velit sed sit aliquam.,4
+1008,chat,2025-06-15T04:36:05.454696,Customer support didn't help at all. Ut est consectetur eius velit tempora etincidunt eius.,1
+1009,survey,2025-07-17T01:33:05.454696,Late delivery and item was damaged. Dolorem tempora non dolor non sed amet sed.,2
+1010,in_app,2025-07-25T18:16:05.454696,"Great product, loved the experience. Eius quisquam dolorem modi.",5
+1011,email,2025-10-06T16:37:05.454696,Fast delivery and excellent packaging!!! Quiquia amet sed quaerat magnam non velit.,4
+1012,in_app,2025-07-20T22:18:05.454696,Product stopped working within a week. Voluptatem sit quaerat tempora.,3
+1013,social_media,2025-10-09T08:35:05.454696,Very satisfied with the customer service. Quaerat quisquam quisquam non.,5
+1014,in_app,2025-09-08T13:06:05.454696,Fast delivery and excellent packaging. Numquam aliquam amet consectetur dolorem velit adipisci neque.,5
+1015,chat,2025-06-23T19:35:05.454696,"Product is okay, nothing special.",5
+1016,chat,2025-05-21T07:51:05.454696,"Great product, loved the experience. Est sit non velit non.",4
+1017,social_media,2025-10-04T08:49:05.454696,"Average experience, expected some improvements.",4
+1018,email,2025-09-05T15:42:05.454696,Late delivery and item was damaged. Consectetur aliquam sit etincidunt non velit voluptatem dolore.,1
+1019,chat,2025-08-22T05:11:05.454696,Late delivery and item was damaged. Quisquam quaerat tempora numquam quaerat dolor.,3
+1020,email,2025-06-28T04:02:05.454696,Product stopped working within a week. Dolorem neque quaerat magnam tempora dolorem quiquia.,3
+1021,email,2025-06-07T20:57:05.454696,Late delivery and item was damaged. Consectetur tempora dolor sit dolore labore.,1
+1022,survey,2025-06-19T00:06:05.454696,"Good value for money, will recommend. Est quisquam consectetur dolore aliquam magnam etincidunt.",4
+1023,survey,2025-07-28T04:02:05.454696,Late delivery and item was damaged. Neque voluptatem quaerat consectetur dolor dolorem.,1
+1024,survey,2025-10-26T21:46:05.454696,"Good value for money, will recommend. Quisquam neque quiquia non.",4
+1025,chat,2025-09-02T07:19:05.454696,"Great product, loved the experience. Numquam modi est modi quiquia.",4
+1026,social_media,2025-05-09T04:17:05.454696,"Average experience, expected some improvements.",5
+1027,in_app,2025-08-09T01:25:05.454696,Product stopped working within a week!!! Porro dolor neque dolor.,3
+1028,survey,2025-07-06T21:56:05.454696,"Great product, loved the experience. Dolore velit dolor sed dolorem.",5
+1029,chat,2025-05-14T13:25:05.454696,"Average experience, expected some improvements.",4
+1030,email,2025-07-24T21:47:05.454696,Customer support didn't help at all. Etincidunt etincidunt amet quiquia sit quisquam.,3
+1031,social_media,2025-09-28T20:35:05.454696,"Average experience, expected some improvements.",1
+1032,chat,2025-07-02T02:27:05.454696,Product stopped working within a week. Sed dolore ut etincidunt neque amet consectetur quiquia.,3
+1033,email,2025-09-04T04:10:05.454696,"Good value for money, will recommend. Tempora non numquam ipsum consectetur aliquam tempora.",4
+1034,chat,2025-07-10T19:19:05.454696,Fast delivery and excellent packaging. Est est modi dolor sit aliquam etincidunt.,4
+1035,email,2025-07-10T18:37:05.454696,Very satisfied with the customer service. Amet neque quiquia tempora aliquam.,5
+1036,social_media,2025-05-17T00:27:05.454696,Fast delivery and excellent packaging. Aliquam quiquia non aliquam sed.,5
+1037,social_media,2025-08-19T15:14:05.454696,The app works as intended.,4
+1038,in_app,2025-07-02T02:56:05.454696,"Good value for money, will recommend. Non dolorem magnam consectetur aliquam ipsum quaerat voluptatem.",5
+1039,email,2025-05-31T14:30:05.454696,Very satisfied with the customer service!!! Aliquam neque dolor neque.,5
+1040,chat,2025-10-29T14:37:05.454696,"Great product, loved the experience. Porro neque quisquam quiquia aliquam amet voluptatem.",4
+1041,in_app,2025-08-11T10:00:05.454696,"Product is okay, nothing special.",2
+1042,in_app,2025-09-13T20:54:05.454696,Product stopped working within a week. Amet tempora quiquia dolorem porro dolore eius.,3
+1043,in_app,2025-09-05T07:19:05.454696,"Product is okay, nothing special.",3
+1044,social_media,2025-07-18T23:18:05.454696,Product stopped working within a week. Porro dolor quaerat porro neque.,2
+1045,social_media,2025-08-31T09:48:05.454696,Customer support didn't help at all. Voluptatem ut tempora dolore eius.,3
+1046,survey,2025-09-01T21:07:05.454696,"Terrible user experience, crashed often. Aliquam quisquam aliquam consectetur consectetur etincidunt.",3
+1047,social_media,2025-08-12T11:49:05.454696,The app works as intended.,4
+1048,in_app,2025-10-28T15:47:05.454696,"Great product, loved the experience. Quaerat voluptatem amet aliquam dolor tempora.",5
+1049,social_media,2025-07-12T06:08:05.454696,Fast delivery and excellent packaging. Amet eius labore dolore ut.,5
+1050,social_media,2025-05-30T04:15:05.454696,Product stopped working within a week. Dolorem amet sit amet ipsum ipsum ut.,1
+1051,chat,2025-09-26T09:28:05.454696,Very satisfied with the customer service. Est velit magnam tempora numquam.,4
+1052,social_media,2025-07-20T18:13:05.454696,Fast delivery and excellent packaging. Modi aliquam amet ut eius adipisci.,4
+1053,survey,2025-07-20T00:48:05.454696,"Product is okay, nothing special!!!",2
+1054,in_app,2025-05-11T17:43:05.454696,Fast delivery and excellent packaging. Modi modi ut modi quiquia quaerat sed ut.,4
+1055,in_app,2025-06-20T10:53:05.454696,"Product is okay, nothing special.",5
+1056,survey,2025-07-09T16:56:05.454696,Fast delivery and excellent packaging. Modi dolorem labore magnam.,4
+1057,in_app,2025-06-05T19:00:05.454696,"Good value for money, will recommend. Magnam dolorem tempora eius dolor amet ut.",5
+1058,in_app,2025-07-06T01:48:05.454696,"Terrible user experience, crashed often. Dolore quisquam aliquam non aliquam.",2
+1059,chat,2025-06-28T00:27:05.454696,Very satisfied with the customer service!!! Voluptatem quisquam consectetur non sit voluptatem velit.,4
+1060,survey,2025-10-06T06:37:05.454696,"Terrible user experience, crashed often. Est consectetur labore numquam aliquam modi dolorem.",1
+1061,survey,2025-06-12T02:27:05.454696,"Average experience, expected some improvements.",4
+1062,chat,2025-05-28T13:25:05.454696,The app works as intended.,4
+1063,in_app,2025-05-22T22:34:05.454696,Customer support didn't help at all. Velit modi non amet amet.,3
+1064,survey,2025-09-26T10:39:05.454696,Late delivery and item was damaged. Ut aliquam quaerat dolorem magnam.,2
+1065,chat,2025-06-08T07:32:05.454696,Fast delivery and excellent packaging. Magnam quisquam dolore est dolore quisquam aliquam est.,4
+1066,survey,2025-10-19T13:13:05.454696,"Great product, loved the experience. Quaerat ipsum dolorem eius.",5
+1067,social_media,2025-09-08T16:06:05.454696,Fast delivery and excellent packaging. Quaerat ut labore dolorem voluptatem labore sed.,5
+1068,survey,2025-08-26T21:07:05.454696,Very satisfied with the customer service. Labore dolore numquam ipsum velit dolore dolor.,4
+1069,chat,2025-05-25T11:08:05.454696,Late delivery and item was damaged. Non tempora modi quaerat ipsum quiquia eius voluptatem.,3
+1070,social_media,2025-08-10T04:19:05.454696,Very satisfied with the customer service!!! Ipsum non voluptatem modi est.,4
+1071,survey,2025-06-10T14:55:05.454696,Product stopped working within a week. Labore quaerat porro neque dolor.,1
+1072,chat,2025-06-17T05:16:05.454696,Late delivery and item was damaged. Tempora labore consectetur sed aliquam.,3
+1073,social_media,2025-05-06T07:53:05.454696,Product stopped working within a week. Non aliquam neque est sed amet magnam ut.,3
+1074,survey,2025-09-19T01:37:05.454696,Product stopped working within a week. Voluptatem etincidunt sit modi ut amet non quiquia.,3
+1075,survey,2025-10-24T00:09:05.454696,"Product is okay, nothing special.",1
+1076,survey,2025-09-10T19:20:05.454696,"Good value for money, will recommend. Amet neque etincidunt dolorem voluptatem adipisci quisquam.",4
+1077,social_media,2025-06-22T17:17:05.454696,Fast delivery and excellent packaging. Dolorem est dolorem voluptatem sed labore sit magnam.,4
+1078,chat,2025-06-30T22:53:05.454696,"Great product, loved the experience. Sit ipsum non voluptatem tempora dolore modi.",4
+1079,survey,2025-08-09T10:51:05.454696,Very satisfied with the customer service. Voluptatem quisquam numquam adipisci labore modi neque.,5
+1080,social_media,2025-10-30T08:07:05.454696,Very satisfied with the customer service!!! Numquam eius dolorem dolore quisquam adipisci tempora.,5
+1081,in_app,2025-05-08T13:51:05.454696,"Good value for money, will recommend. Ipsum quiquia modi voluptatem velit numquam.",5
+1082,email,2025-07-25T18:18:05.454696,Product stopped working within a week. Tempora voluptatem magnam quisquam quiquia est est.,1
+1083,email,2025-05-17T06:53:05.454696,Product stopped working within a week. Magnam ipsum sit quisquam quaerat.,3
+1084,email,2025-08-25T23:34:05.454696,Fast delivery and excellent packaging. Quiquia tempora adipisci dolore amet.,4
+1085,in_app,2025-08-12T20:02:05.454696,"Great product, loved the experience. Velit consectetur tempora eius ipsum sit consectetur sit.",5
+1086,email,2025-06-26T22:11:05.454696,Fast delivery and excellent packaging. Amet numquam quaerat ut dolorem neque etincidunt.,4
+1087,chat,2025-05-27T02:32:05.454696,Product stopped working within a week. Etincidunt dolorem adipisci eius.,3
+1088,chat,2025-07-16T23:34:05.454696,Very satisfied with the customer service. Sed eius est dolorem.,4
+1089,email,2025-08-28T09:27:05.454696,Very satisfied with the customer service. Eius magnam velit ut ut quaerat tempora.,4
+1090,social_media,2025-09-23T07:49:05.454696,"Good value for money, will recommend. Ut sit porro porro labore.",4
+1091,social_media,2025-06-20T20:54:05.454696,Product stopped working within a week. Neque quaerat porro non ipsum eius ipsum.,3
+1092,social_media,2025-07-15T20:48:05.454696,Fast delivery and excellent packaging!!! Ut dolorem numquam dolorem ipsum.,5
+1093,in_app,2025-06-23T10:50:05.454696,"Product is okay, nothing special.",4
+1094,social_media,2025-06-18T14:14:05.454696,Fast delivery and excellent packaging. Tempora quiquia adipisci numquam quaerat velit magnam.,4
+1095,survey,2025-05-13T13:52:05.454696,"Great product, loved the experience. Eius voluptatem est quiquia magnam aliquam.",5
+1096,survey,2025-10-21T23:46:05.454696,"Good value for money, will recommend!!! Amet quisquam eius aliquam.",5
+1097,social_media,2025-06-29T07:30:05.454696,"Terrible user experience, crashed often. Numquam dolorem amet quiquia dolor tempora quiquia.",1
+1098,email,2025-05-23T09:44:05.454696,Very satisfied with the customer service. Voluptatem neque dolore etincidunt numquam adipisci modi tempora.,5
+1099,in_app,2025-09-01T05:27:05.454696,"Terrible user experience, crashed often. Amet eius quaerat dolor labore.",3
+1100,email,2025-08-20T19:09:05.454696,Very satisfied with the customer service. Est quisquam non sed etincidunt ipsum.,4
+1101,chat,2025-08-05T20:16:05.454696,Customer support didn't help at all. Aliquam etincidunt eius quisquam.,3
+1102,survey,2025-10-19T07:38:05.454696,Product stopped working within a week. Velit eius dolorem tempora quisquam dolor quaerat.,3
+1103,email,2025-10-29T13:20:05.454696,"Good value for money, will recommend. Adipisci numquam ut neque modi etincidunt consectetur.",5
+1104,email,2025-06-18T00:22:05.454696,Very satisfied with the customer service. Neque aliquam ipsum numquam.,5
+1105,survey,2025-10-29T22:57:05.454696,Product stopped working within a week. Etincidunt ipsum quisquam dolore etincidunt amet numquam.,3
+1106,in_app,2025-05-19T03:16:05.454696,"Good value for money, will recommend. Dolorem non quiquia dolore quaerat voluptatem.",5
+1107,survey,2025-07-08T03:32:05.454696,"Average experience, expected some improvements.",4
+1108,social_media,2025-08-23T22:40:05.454696,Fast delivery and excellent packaging. Quisquam ipsum tempora dolorem magnam ipsum velit.,4
+1109,email,2025-10-11T21:29:05.454696,"Great product, loved the experience. Sit numquam ipsum neque consectetur velit adipisci numquam.",4
+1110,in_app,2025-06-03T08:27:05.454696,"Terrible user experience, crashed often. Sit amet dolorem neque sed.",3
+1111,social_media,2025-07-29T10:56:05.454696,Late delivery and item was damaged. Est non quiquia sed neque magnam consectetur voluptatem.,1
+1112,survey,2025-06-14T03:44:05.454696,Product stopped working within a week. Consectetur est amet magnam eius labore porro dolor.,2
+1113,social_media,2025-08-03T22:59:05.454696,"Average experience, expected some improvements.",5
+1114,social_media,2025-09-03T02:53:05.454696,Customer support didn't help at all. Tempora quaerat consectetur aliquam.,2
+1115,social_media,2025-08-09T04:00:05.454696,"Terrible user experience, crashed often. Quaerat porro porro eius.",1
+1116,survey,2025-07-25T10:01:05.454696,"Average experience, expected some improvements.",3
+1117,chat,2025-08-13T04:59:05.454696,"Terrible user experience, crashed often. Velit adipisci aliquam numquam.",3
+1118,survey,2025-06-02T03:04:05.454696,"Terrible user experience, crashed often. Neque sit eius eius neque dolorem etincidunt dolor.",2
+1119,email,2025-05-08T06:31:05.454696,The app works as intended.,5
+1120,survey,2025-07-11T06:11:05.454696,"Good value for money, will recommend!!! Consectetur ut labore sit.",5
+1121,social_media,2025-05-18T22:43:05.454696,"Product is okay, nothing special.",2
+1122,survey,2025-08-07T05:13:05.454696,Fast delivery and excellent packaging. Quaerat ut velit quiquia sed.,4
+1123,social_media,2025-07-10T22:49:05.454696,"Good value for money, will recommend. Modi magnam aliquam dolore magnam labore neque est.",4
+1124,survey,2025-06-11T18:06:05.454696,Customer support didn't help at all. Numquam ipsum amet ut est consectetur amet amet.,1
+1125,in_app,2025-08-03T01:50:05.454696,"Great product, loved the experience. Neque porro non est quaerat modi quaerat numquam.",5
+1126,in_app,2025-07-02T01:52:05.454696,Fast delivery and excellent packaging. Sit labore magnam velit porro tempora adipisci.,4
+1127,chat,2025-10-03T13:58:05.454696,Late delivery and item was damaged. Eius quaerat amet voluptatem voluptatem dolore quisquam modi.,3
+1128,email,2025-06-19T21:02:05.454696,"Product is okay, nothing special!!!",1
+1129,survey,2025-09-04T17:41:05.454696,Customer support didn't help at all!!! Neque voluptatem est aliquam etincidunt.,3
+1130,in_app,2025-06-17T04:16:05.454696,Very satisfied with the customer service. Eius sed dolorem adipisci dolorem ut dolorem.,5
+1131,in_app,2025-07-13T12:31:05.454696,Product stopped working within a week. Ipsum velit quiquia velit numquam quiquia.,3
+1132,in_app,2025-10-12T23:22:05.454696,"Great product, loved the experience. Dolorem quisquam neque etincidunt.",5
+1133,chat,2025-08-25T14:01:05.454696,Fast delivery and excellent packaging. Velit non labore velit labore.,4
+1134,chat,2025-10-08T12:50:05.454696,Customer support didn't help at all. Neque quisquam dolor ipsum.,1
+1135,chat,2025-09-10T19:28:05.454696,The app works as intended.,4
+1136,social_media,2025-10-06T18:28:05.454696,"Product is okay, nothing special.",4
+1137,social_media,2025-06-03T02:02:05.454696,"Average experience, expected some improvements.",4
+1138,social_media,2025-10-28T21:32:05.454696,"Good value for money, will recommend!!! Quaerat sit sed velit quiquia velit.",4
+1139,in_app,2025-10-17T03:59:05.454696,Very satisfied with the customer service. Etincidunt eius neque est neque etincidunt.,4
+1140,chat,2025-08-09T01:22:05.454696,Late delivery and item was damaged. Velit ipsum porro amet.,3
+1141,in_app,2025-05-21T15:09:05.454696,Fast delivery and excellent packaging!!! Etincidunt numquam consectetur quaerat amet adipisci.,5
+1142,email,2025-08-07T15:17:05.454696,Customer support didn't help at all. Numquam quiquia ut eius.,2
+1143,survey,2025-10-14T01:09:05.454696,Late delivery and item was damaged. Dolore voluptatem eius modi aliquam numquam tempora aliquam.,2
+1144,email,2025-10-17T00:18:05.454696,Late delivery and item was damaged. Magnam modi numquam ipsum porro.,3
+1145,in_app,2025-07-23T12:37:05.454696,"Terrible user experience, crashed often. Non etincidunt consectetur velit velit tempora.",2
+1146,survey,2025-06-10T20:20:05.454696,"Great product, loved the experience. Aliquam sit neque sit velit adipisci etincidunt dolorem.",5
+1147,survey,2025-08-14T20:33:05.454696,"Average experience, expected some improvements.",4
+1148,email,2025-06-01T09:06:05.454696,Late delivery and item was damaged. Quisquam quiquia quiquia dolor.,3
+1149,social_media,2025-07-02T22:40:05.454696,Fast delivery and excellent packaging. Est modi velit modi eius labore dolor.,5
+1150,email,2025-08-23T01:41:05.454696,"Good value for money, will recommend. Tempora etincidunt quiquia ut tempora ut non.",5
+1151,social_media,2025-10-18T13:43:05.454696,"Terrible user experience, crashed often!!! Aliquam tempora tempora quiquia amet velit.",2
+1152,survey,2025-09-14T00:41:05.454696,"Good value for money, will recommend. Amet sit aliquam labore.",4
+1153,social_media,2025-05-19T16:16:05.454696,Customer support didn't help at all. Sit aliquam est ut neque.,1
+1154,survey,2025-06-22T19:57:05.454696,Customer support didn't help at all. Numquam dolorem labore quiquia dolore.,2
+1155,survey,2025-09-20T06:22:05.454696,"Product is okay, nothing special.",4
+1156,chat,2025-07-04T23:56:05.454696,"Good value for money, will recommend. Quaerat aliquam aliquam ipsum quaerat dolor porro porro.",4
+1157,chat,2025-08-12T01:57:05.454696,"Great product, loved the experience. Etincidunt aliquam neque velit voluptatem quisquam.",4
+1158,email,2025-10-18T08:40:05.454696,"Great product, loved the experience. Consectetur est dolor velit quiquia.",5
+1159,social_media,2025-06-15T12:04:05.454696,Late delivery and item was damaged. Magnam sit modi quaerat neque magnam.,2
+1160,chat,2025-10-04T18:15:05.454696,Product stopped working within a week!!! Sit quiquia ipsum neque.,1
+1161,survey,2025-08-13T02:58:05.454696,"Good value for money, will recommend. Non adipisci eius eius.",4
+1162,email,2025-05-22T11:14:05.454696,Late delivery and item was damaged. Quisquam magnam quisquam tempora non.,3
+1163,email,2025-07-03T09:53:05.454696,Fast delivery and excellent packaging. Ut ut dolore ut dolore.,4
+1164,survey,2025-09-04T20:50:05.454696,Customer support didn't help at all. Sit dolore quisquam adipisci dolorem neque quiquia sed.,2
+1165,survey,2025-10-14T20:47:05.454696,"Product is okay, nothing special.",4
+1166,survey,2025-10-16T03:23:05.454696,Fast delivery and excellent packaging. Dolore magnam voluptatem sed consectetur ipsum quaerat consectetur.,5
+1167,email,2025-10-29T00:48:05.454696,"Product is okay, nothing special!!!",4
+1168,survey,2025-09-29T16:54:05.454696,Fast delivery and excellent packaging. Labore labore ipsum non.,5
+1169,in_app,2025-07-15T17:23:05.454696,"Product is okay, nothing special.",4
+1170,in_app,2025-05-12T14:30:05.454696,Product stopped working within a week. Aliquam numquam eius dolorem neque neque dolorem non.,3
+1171,email,2025-08-04T02:18:05.454696,"Terrible user experience, crashed often. Velit sed etincidunt neque.",3
+1172,social_media,2025-09-28T06:44:05.454696,"Terrible user experience, crashed often. Magnam voluptatem non non.",1
+1173,in_app,2025-06-01T03:09:05.454696,The app works as intended.,4
+1174,survey,2025-06-01T18:02:05.454696,Fast delivery and excellent packaging. Quisquam neque porro magnam magnam est quisquam.,5
+1175,email,2025-08-20T19:49:05.454696,Customer support didn't help at all. Consectetur eius ipsum sit.,3
+1176,in_app,2025-06-08T05:13:05.454696,"Average experience, expected some improvements!!!",4
+1177,in_app,2025-06-21T18:11:05.454696,The app works as intended!!!,4
+1178,chat,2025-06-07T18:35:05.454696,Late delivery and item was damaged. Ut sed neque amet.,2
+1179,survey,2025-05-09T07:34:05.454696,Fast delivery and excellent packaging. Quaerat porro quiquia est.,4
+1180,survey,2025-06-07T00:59:05.454696,Very satisfied with the customer service. Adipisci consectetur dolorem est adipisci.,4
+1181,in_app,2025-10-15T15:35:05.454696,The app works as intended.,3
+1182,email,2025-07-06T00:08:05.454696,"Average experience, expected some improvements.",3
+1183,email,2025-07-13T09:27:05.454696,Product stopped working within a week!!! Adipisci quisquam sed ut modi tempora dolore.,3
+1184,chat,2025-05-26T00:15:05.454696,"Good value for money, will recommend. Sed voluptatem quisquam sed quiquia dolorem.",4
+1185,email,2025-10-01T16:39:05.454696,Product stopped working within a week. Neque labore labore numquam porro est aliquam adipisci.,3
+1186,in_app,2025-07-12T11:37:05.454696,Late delivery and item was damaged. Quisquam consectetur porro eius neque ipsum dolor.,2
+1187,survey,2025-06-04T07:48:05.454696,Customer support didn't help at all. Ipsum velit amet labore consectetur ut est.,2
+1188,in_app,2025-09-20T01:15:05.454696,Fast delivery and excellent packaging. Sit non labore eius quaerat quaerat dolore ipsum.,4
+1189,survey,2025-10-20T19:15:05.454696,"Good value for money, will recommend. Magnam est labore sit quaerat amet magnam eius.",4
+1190,email,2025-05-14T22:12:05.454696,Product stopped working within a week. Etincidunt labore sed etincidunt modi adipisci quaerat.,2
+1191,chat,2025-08-27T11:49:05.454696,Customer support didn't help at all. Eius consectetur quiquia adipisci numquam dolorem modi.,3
+1192,social_media,2025-09-01T05:08:05.454696,The app works as intended.,2
+1193,in_app,2025-06-29T08:23:05.454696,Product stopped working within a week. Modi etincidunt ipsum ut.,1
+1194,survey,2025-06-13T15:03:05.454696,Customer support didn't help at all. Ipsum neque modi amet quaerat quisquam eius.,3
+1195,in_app,2025-05-18T13:16:05.454696,Customer support didn't help at all. Eius ipsum numquam labore modi adipisci ipsum neque.,3
+1196,survey,2025-05-14T12:42:05.454696,"Good value for money, will recommend. Labore porro dolorem adipisci est magnam quaerat.",4
+1197,survey,2025-06-29T00:09:05.454696,Late delivery and item was damaged. Sed ipsum aliquam dolor quaerat neque.,3
+1198,chat,2025-06-19T01:44:05.454696,Fast delivery and excellent packaging. Adipisci amet dolorem velit adipisci sit sed.,5
+1199,in_app,2025-05-26T18:49:05.454696,"Terrible user experience, crashed often. Voluptatem sit quisquam ipsum dolor.",1
+1200,survey,2025-07-17T20:47:05.454696,"Good value for money, will recommend. Modi magnam dolor dolore consectetur quisquam.",4
+1201,chat,2025-08-06T04:32:05.454696,"Great product, loved the experience. Dolorem sit dolor adipisci sed porro.",5
+1202,survey,2025-10-07T03:46:05.454696,Late delivery and item was damaged. Sed ut consectetur ipsum quiquia amet dolor dolorem.,3
+1203,chat,2025-05-31T21:40:05.454696,Very satisfied with the customer service!!! Consectetur ipsum amet neque est tempora sit eius.,5
+1204,survey,2025-06-08T04:20:05.454696,"Good value for money, will recommend. Numquam ut quisquam tempora porro amet.",4
+1205,email,2025-09-26T20:51:05.454696,Fast delivery and excellent packaging!!! Sit neque dolore voluptatem ut.,4
+1206,social_media,2025-05-28T13:13:05.454696,Very satisfied with the customer service. Ipsum consectetur quiquia sed ut.,5
+1207,social_media,2025-09-04T07:41:05.454696,Product stopped working within a week!!! Labore est numquam dolorem dolore amet.,3
+1208,social_media,2025-06-13T11:58:05.454696,Very satisfied with the customer service. Neque dolore voluptatem est.,4
+1209,survey,2025-05-15T14:55:05.454696,The app works as intended.,4
+1210,survey,2025-05-29T17:47:05.454696,Customer support didn't help at all. Modi velit sed aliquam adipisci porro eius labore.,2
+1211,survey,2025-06-05T23:53:05.454696,Fast delivery and excellent packaging!!! Etincidunt quiquia ipsum dolor dolor tempora aliquam tempora.,5
+1212,in_app,2025-09-18T03:04:05.454696,"Great product, loved the experience. Magnam voluptatem ipsum ipsum dolor tempora.",5
+1213,in_app,2025-09-16T10:01:05.454696,Very satisfied with the customer service. Labore eius modi sed adipisci adipisci voluptatem voluptatem.,4
+1214,survey,2025-08-02T03:16:05.454696,"Terrible user experience, crashed often. Non consectetur consectetur porro sit ut.",3
+1215,email,2025-08-10T11:27:05.454696,Product stopped working within a week. Dolor voluptatem est modi sed aliquam quiquia quisquam.,3
+1216,chat,2025-06-11T12:49:05.454696,"Average experience, expected some improvements.",4
+1217,chat,2025-08-07T18:56:05.454696,"Terrible user experience, crashed often. Sit non quaerat dolorem velit adipisci aliquam voluptatem.",2
+1218,social_media,2025-10-17T13:16:05.454696,Late delivery and item was damaged. Est dolorem velit ipsum velit numquam ut porro.,3
+1219,social_media,2025-07-09T04:33:05.454696,Customer support didn't help at all. Magnam tempora etincidunt tempora non adipisci.,3
+1220,survey,2025-09-25T20:26:05.454696,"Great product, loved the experience. Neque quiquia est sed dolore ipsum.",4
+1221,chat,2025-10-24T18:49:05.454696,Fast delivery and excellent packaging. Dolorem aliquam modi quaerat non etincidunt magnam.,4
+1222,survey,2025-10-01T09:10:05.454696,Customer support didn't help at all. Porro aliquam neque labore.,1
+1223,survey,2025-09-02T13:57:05.454696,Late delivery and item was damaged. Non adipisci ipsum etincidunt quiquia non sit.,3
+1224,social_media,2025-05-13T23:17:05.454696,Late delivery and item was damaged. Ut quisquam dolorem etincidunt neque quaerat dolore.,3
+1225,in_app,2025-06-23T08:49:05.454696,Customer support didn't help at all. Dolorem adipisci sit dolor eius eius adipisci consectetur.,1
+1226,chat,2025-08-20T07:31:05.454696,"Terrible user experience, crashed often. Labore ipsum ipsum eius magnam dolore.",1
+1227,chat,2025-09-02T14:43:05.454696,Very satisfied with the customer service. Eius sed tempora labore ipsum labore.,5
+1228,email,2025-09-23T07:08:05.454696,"Average experience, expected some improvements!!!",4
+1229,chat,2025-08-18T00:46:05.454696,"Great product, loved the experience. Consectetur consectetur numquam eius porro dolorem sit.",4
+1230,chat,2025-08-01T14:38:05.454696,"Great product, loved the experience. Ut est ipsum dolorem quiquia sit.",5
+1231,in_app,2025-06-06T18:07:05.454696,Late delivery and item was damaged. Dolor adipisci magnam dolorem voluptatem consectetur velit etincidunt.,1
+1232,email,2025-10-14T08:52:05.454696,"Good value for money, will recommend. Dolor adipisci dolore quisquam amet aliquam eius dolor.",4
+1233,survey,2025-09-18T00:53:05.454696,"Great product, loved the experience. Eius est aliquam dolorem non magnam.",5
+1234,in_app,2025-07-17T13:12:05.454696,"Product is okay, nothing special.",5
+1235,in_app,2025-07-09T10:12:05.454696,Very satisfied with the customer service. Magnam non etincidunt ut quiquia dolorem.,4
+1236,chat,2025-10-07T18:08:05.454696,Product stopped working within a week. Dolore labore aliquam sed.,2
+1237,chat,2025-06-22T13:22:05.454696,"Great product, loved the experience. Velit voluptatem velit ut sed dolor est.",4
+1238,social_media,2025-05-05T06:14:05.454696,The app works as intended.,4
+1239,chat,2025-05-31T04:38:05.454696,Customer support didn't help at all. Tempora dolorem consectetur aliquam amet non ut magnam.,2
+1240,chat,2025-09-05T03:40:05.454696,Product stopped working within a week. Est consectetur ut quisquam.,2
+1241,in_app,2025-09-30T06:34:05.454696,Fast delivery and excellent packaging. Non aliquam numquam dolor dolorem magnam.,4
+1242,in_app,2025-06-07T09:14:05.454696,Very satisfied with the customer service. Etincidunt amet voluptatem etincidunt modi.,5
+1243,in_app,2025-07-20T06:53:05.454696,Very satisfied with the customer service. Quisquam modi est adipisci numquam.,4
+1244,survey,2025-06-17T15:36:05.454696,Product stopped working within a week. Aliquam modi sit velit neque magnam.,1
+1245,chat,2025-07-29T11:58:05.454696,"Great product, loved the experience. Modi numquam adipisci voluptatem dolor ipsum porro.",4
+1246,chat,2025-09-21T19:26:05.454696,Late delivery and item was damaged!!! Quisquam aliquam sit dolore est consectetur dolorem quaerat.,1
+1247,in_app,2025-10-01T04:03:05.454696,"Good value for money, will recommend. Dolor consectetur quiquia velit amet sed amet neque.",4
+1248,in_app,2025-05-06T22:33:05.454696,Late delivery and item was damaged. Modi adipisci aliquam dolorem velit quiquia.,2
+1249,email,2025-10-25T05:57:05.454696,"Average experience, expected some improvements!!!",5
+1250,survey,2025-08-02T17:45:05.454696,"Good value for money, will recommend. Aliquam eius velit quisquam.",4
+1251,chat,2025-08-04T13:08:05.454696,The app works as intended.,3
+1252,social_media,2025-06-19T15:45:05.454696,Late delivery and item was damaged. Velit adipisci numquam quisquam porro aliquam quisquam dolorem.,2
+1253,chat,2025-05-27T21:10:05.454696,Fast delivery and excellent packaging. Sed labore aliquam ipsum labore.,4
+1254,in_app,2025-09-22T14:26:05.454696,"Average experience, expected some improvements.",5
+1255,survey,2025-09-05T11:17:05.454696,"Great product, loved the experience. Aliquam ipsum adipisci aliquam quiquia adipisci sed amet.",5
+1256,chat,2025-08-20T15:11:05.454696,Fast delivery and excellent packaging!!! Dolorem quiquia dolore dolore etincidunt numquam labore.,4
+1257,chat,2025-09-12T12:01:05.454696,The app works as intended.,4
+1258,chat,2025-07-08T03:05:05.454696,"Average experience, expected some improvements.",3
+1259,chat,2025-08-02T11:53:05.454696,"Great product, loved the experience. Labore magnam ut velit porro dolore.",5
+1260,social_media,2025-08-26T21:39:05.454696,Customer support didn't help at all. Porro porro sit tempora.,3
+1261,chat,2025-07-13T03:22:05.454696,"Product is okay, nothing special.",5
+1262,chat,2025-10-05T10:46:05.454696,Fast delivery and excellent packaging. Sit amet velit numquam tempora amet neque etincidunt.,4
+1263,in_app,2025-10-11T15:59:05.454696,Fast delivery and excellent packaging. Consectetur non eius velit aliquam non.,5
+1264,email,2025-10-01T18:51:05.454696,"Great product, loved the experience. Dolorem numquam tempora etincidunt.",5
+1265,in_app,2025-06-11T16:28:05.454696,"Product is okay, nothing special.",4
+1266,survey,2025-06-17T05:27:05.454696,Fast delivery and excellent packaging. Quiquia dolor ut voluptatem.,4
+1267,chat,2025-10-01T10:34:05.454696,"Good value for money, will recommend. Dolor ipsum amet labore modi.",4
+1268,social_media,2025-09-24T12:07:05.454696,"Product is okay, nothing special.",3
+1269,social_media,2025-08-22T07:02:05.454696,"Terrible user experience, crashed often. Amet sed etincidunt neque aliquam aliquam quaerat consectetur.",2
+1270,survey,2025-09-10T13:34:05.454696,"Product is okay, nothing special.",3
+1271,survey,2025-07-09T20:48:05.454696,"Terrible user experience, crashed often. Porro etincidunt adipisci non.",3
+1272,in_app,2025-06-23T04:02:05.454696,Very satisfied with the customer service. Labore labore ut quiquia consectetur est ut tempora.,5
+1273,email,2025-05-24T14:50:05.454696,Very satisfied with the customer service. Adipisci sed ut adipisci ipsum.,4
+1274,survey,2025-05-22T09:00:05.454696,"Good value for money, will recommend. Est velit quaerat voluptatem voluptatem sit sit.",4
+1275,social_media,2025-06-22T17:22:05.454696,"Product is okay, nothing special.",4
+1276,survey,2025-07-02T01:37:05.454696,The app works as intended.,3
+1277,survey,2025-07-24T13:58:05.454696,"Great product, loved the experience!!! Velit ipsum quiquia dolor dolore neque aliquam numquam.",5
+1278,chat,2025-07-25T10:24:05.454696,Very satisfied with the customer service. Consectetur sit quiquia quaerat amet quisquam eius aliquam.,4
+1279,chat,2025-09-16T17:24:05.454696,Late delivery and item was damaged. Quaerat velit aliquam quisquam sit quiquia neque dolorem.,1
+1280,survey,2025-10-27T23:11:05.454696,Fast delivery and excellent packaging!!! Sed numquam sit etincidunt.,5
+1281,email,2025-09-30T06:09:05.454696,Product stopped working within a week. Modi ut quaerat ipsum.,2
+1282,survey,2025-08-17T09:33:05.454696,"Average experience, expected some improvements.",3
+1283,in_app,2025-06-15T04:58:05.454696,Fast delivery and excellent packaging. Velit etincidunt consectetur eius ipsum non magnam.,4
+1284,survey,2025-08-09T21:05:05.454696,The app works as intended.,5
+1285,chat,2025-07-22T07:30:05.454696,Fast delivery and excellent packaging. Ut voluptatem non porro.,4
+1286,survey,2025-10-25T04:33:05.454696,Very satisfied with the customer service. Quiquia modi amet ut amet dolore porro.,5
+1287,social_media,2025-09-02T09:17:05.454696,Very satisfied with the customer service. Sit porro voluptatem velit porro sit quiquia tempora.,5
+1288,survey,2025-08-06T00:32:05.454696,"Great product, loved the experience. Aliquam neque eius numquam amet quiquia neque quaerat.",4
+1289,in_app,2025-06-20T03:34:05.454696,"Good value for money, will recommend!!! Ipsum magnam modi amet etincidunt ipsum.",5
+1290,social_media,2025-05-19T19:13:05.454696,"Good value for money, will recommend. Sed velit numquam adipisci sit est.",4
+1291,survey,2025-10-28T04:11:05.454696,"Average experience, expected some improvements.",5
+1292,survey,2025-09-06T20:06:05.454696,"Average experience, expected some improvements.",3
+1293,in_app,2025-10-05T03:02:05.454696,The app works as intended.,3
+1294,in_app,2025-09-10T02:01:05.454696,"Good value for money, will recommend. Velit labore velit voluptatem.",5
+1295,email,2025-07-17T01:28:05.454696,"Average experience, expected some improvements.",5
+1296,email,2025-06-23T07:30:05.454696,The app works as intended.,3
+1297,survey,2025-08-20T12:59:05.454696,Product stopped working within a week. Velit modi non adipisci eius modi.,2
+1298,chat,2025-06-14T16:13:05.454696,Product stopped working within a week. Ipsum labore dolore porro quaerat dolore porro.,3
+1299,social_media,2025-10-05T03:09:05.454696,"Average experience, expected some improvements.",3
+1300,chat,2025-08-01T03:22:05.454696,Very satisfied with the customer service. Sed est numquam eius numquam neque quiquia.,4
+1301,social_media,2025-05-16T19:24:05.454696,Very satisfied with the customer service. Dolore adipisci non numquam.,5
+1302,social_media,2025-05-15T04:20:05.454696,"Great product, loved the experience!!! Porro porro tempora consectetur etincidunt magnam adipisci.",5
+1303,social_media,2025-10-13T09:04:05.454696,Late delivery and item was damaged. Amet etincidunt magnam aliquam amet quiquia velit eius.,1
+1304,in_app,2025-08-12T15:15:05.454696,"Great product, loved the experience. Quisquam sed dolore est.",4
+1305,survey,2025-09-18T17:49:05.454696,"Average experience, expected some improvements.",4
+1306,in_app,2025-08-10T10:54:05.454696,Product stopped working within a week. Porro aliquam etincidunt voluptatem sed non.,3
+1307,email,2025-06-18T18:34:05.454696,Product stopped working within a week. Quisquam amet velit dolorem voluptatem amet modi magnam.,1
+1308,survey,2025-06-14T19:35:05.454696,Product stopped working within a week. Est voluptatem est dolor modi non.,1
+1309,social_media,2025-09-21T07:54:05.454696,"Terrible user experience, crashed often. Quaerat aliquam quiquia porro quiquia etincidunt amet consectetur.",3
+1310,survey,2025-09-23T06:39:05.454696,"Great product, loved the experience. Quaerat quiquia porro modi dolore.",4
+1311,in_app,2025-08-12T10:59:05.454696,"Great product, loved the experience. Eius neque ut modi non dolorem amet tempora.",4
+1312,survey,2025-09-23T17:40:05.454696,Fast delivery and excellent packaging. Porro quisquam quaerat aliquam dolore sed est.,4
+1313,in_app,2025-07-10T20:34:05.454696,Fast delivery and excellent packaging. Voluptatem quisquam est sit.,5
+1314,social_media,2025-09-15T10:19:05.454696,Product stopped working within a week. Eius magnam quiquia adipisci numquam.,3
+1315,chat,2025-06-21T08:08:05.454696,Product stopped working within a week!!! Ut quaerat dolore consectetur non quaerat.,2
+1316,survey,2025-06-05T13:58:05.454696,Very satisfied with the customer service. Dolor aliquam dolor aliquam amet.,4
+1317,survey,2025-05-08T12:13:05.454696,"Great product, loved the experience. Dolore dolorem quisquam non.",4
+1318,email,2025-07-22T22:23:05.454696,Customer support didn't help at all. Dolorem dolorem ipsum sit amet.,3
+1319,chat,2025-09-12T09:26:05.454696,Customer support didn't help at all. Sit neque sed voluptatem.,1
+1320,chat,2025-06-07T21:17:05.454696,Product stopped working within a week. Non quiquia porro voluptatem est consectetur voluptatem.,2
+1321,survey,2025-09-14T22:12:05.454696,"Great product, loved the experience. Eius quaerat quaerat tempora tempora est eius.",4
+1322,survey,2025-09-08T12:26:05.454696,Customer support didn't help at all. Sit modi magnam consectetur dolorem dolor dolore.,3
+1323,survey,2025-05-28T15:22:05.454696,"Great product, loved the experience. Dolore voluptatem eius sed.",5
+1324,survey,2025-07-03T08:51:05.454696,Late delivery and item was damaged. Tempora ipsum labore amet.,3
+1325,survey,2025-07-16T13:39:05.454696,Late delivery and item was damaged!!! Magnam sit magnam ipsum dolorem modi.,3
+1326,chat,2025-10-08T17:46:05.454696,Product stopped working within a week. Consectetur ipsum ut labore labore modi.,1
+1327,in_app,2025-06-06T01:53:05.454696,"Product is okay, nothing special.",4
+1328,social_media,2025-05-06T15:27:05.454696,Fast delivery and excellent packaging. Dolorem ut numquam labore porro numquam.,5
+1329,social_media,2025-08-09T00:11:05.454696,The app works as intended.,3
+1330,in_app,2025-10-26T03:38:05.454696,"Good value for money, will recommend. Ipsum eius tempora est sit labore quiquia tempora.",4
+1331,email,2025-07-20T23:02:05.454696,The app works as intended.,4
+1332,social_media,2025-09-25T08:44:05.454696,"Good value for money, will recommend. Amet est non velit eius.",5
+1333,in_app,2025-05-13T20:18:05.454696,"Good value for money, will recommend. Velit numquam magnam dolor.",5
+1334,social_media,2025-08-18T20:59:05.454696,"Great product, loved the experience. Modi ut magnam modi.",5
+1335,email,2025-07-17T05:33:05.454696,The app works as intended.,4
+1336,email,2025-10-07T07:11:05.454696,"Good value for money, will recommend. Numquam neque non voluptatem sit dolore adipisci consectetur.",4
+1337,email,2025-08-03T20:17:05.454696,The app works as intended.,5
+1338,chat,2025-05-16T14:23:05.454696,Fast delivery and excellent packaging. Sed aliquam est eius.,5
+1339,survey,2025-08-13T08:12:05.454696,Fast delivery and excellent packaging. Porro consectetur ipsum adipisci aliquam dolore porro.,4
+1340,in_app,2025-10-18T13:15:05.454696,"Good value for money, will recommend!!! Est dolorem porro sed.",4
+1341,email,2025-06-15T18:33:05.454696,Fast delivery and excellent packaging. Dolor labore neque est.,4
+1342,chat,2025-10-28T03:52:05.454696,Very satisfied with the customer service. Voluptatem neque non dolore aliquam labore tempora velit.,4
+1343,social_media,2025-07-30T00:09:05.454696,Product stopped working within a week. Porro quisquam consectetur porro.,1
+1344,chat,2025-09-29T14:24:05.454696,Late delivery and item was damaged!!! Numquam amet voluptatem labore.,1
+1345,in_app,2025-06-19T03:54:05.454696,"Great product, loved the experience. Tempora neque numquam magnam modi tempora.",5
+1346,social_media,2025-10-04T18:45:05.454696,"Good value for money, will recommend. Magnam amet tempora consectetur labore quisquam etincidunt velit.",5
+1347,survey,2025-09-20T08:06:05.454696,"Average experience, expected some improvements.",4
+1348,social_media,2025-10-26T05:54:05.454696,Fast delivery and excellent packaging. Est eius etincidunt velit labore.,5
+1349,chat,2025-06-11T05:35:05.454696,"Great product, loved the experience. Velit tempora est velit ipsum aliquam.",4
+1350,survey,2025-07-28T13:51:05.454696,Very satisfied with the customer service. Etincidunt eius etincidunt amet.,5
+1351,in_app,2025-07-17T13:19:05.454696,Late delivery and item was damaged. Etincidunt amet eius modi non.,3
+1352,chat,2025-09-12T11:42:05.454696,"Terrible user experience, crashed often!!! Consectetur quaerat velit modi eius dolore labore.",1
+1353,social_media,2025-10-28T00:29:05.454696,"Terrible user experience, crashed often. Labore voluptatem labore eius etincidunt voluptatem dolor.",3
+1354,email,2025-09-20T23:33:05.454696,Very satisfied with the customer service. Labore eius modi magnam est quiquia.,4
+1355,survey,2025-08-20T05:43:05.454696,"Great product, loved the experience. Est aliquam amet neque quisquam non.",5
+1356,survey,2025-05-16T15:36:05.454696,"Good value for money, will recommend. Quaerat porro ipsum sit porro ut dolorem.",4
+1357,social_media,2025-07-12T07:39:05.454696,Fast delivery and excellent packaging. Aliquam sed neque dolore neque.,5
+1358,email,2025-07-25T14:26:05.454696,Very satisfied with the customer service. Magnam amet sed est consectetur dolorem adipisci amet.,5
+1359,survey,2025-10-01T18:08:05.454696,"Terrible user experience, crashed often. Aliquam sit numquam labore adipisci quaerat.",3
+1360,social_media,2025-08-05T20:35:05.454696,"Great product, loved the experience. Consectetur quaerat dolorem dolore eius.",4
+1361,survey,2025-05-20T12:00:05.454696,"Good value for money, will recommend. Etincidunt ipsum quaerat modi quaerat.",5
+1362,survey,2025-06-21T20:49:05.454696,"Great product, loved the experience. Modi quisquam est voluptatem.",4
+1363,in_app,2025-09-29T11:10:05.454696,"Great product, loved the experience. Velit magnam neque dolorem dolore tempora amet dolore.",4
+1364,in_app,2025-06-23T06:41:05.454696,The app works as intended.,2
+1365,email,2025-07-20T07:53:05.454696,Fast delivery and excellent packaging. Dolorem consectetur voluptatem dolore dolorem porro non.,4
+1366,survey,2025-06-10T23:08:05.454696,"Good value for money, will recommend. Non quiquia voluptatem dolorem est.",5
+1367,email,2025-08-23T21:46:05.454696,Very satisfied with the customer service. Numquam porro etincidunt ipsum amet quisquam quiquia labore.,5
+1368,social_media,2025-06-04T01:28:05.454696,"Good value for money, will recommend. Sed quisquam ut ipsum etincidunt amet.",4
+1369,email,2025-08-28T06:32:05.454696,Late delivery and item was damaged. Consectetur quaerat tempora labore etincidunt adipisci adipisci.,2
+1370,chat,2025-05-06T03:37:05.454696,The app works as intended.,3
+1371,email,2025-06-25T14:09:05.454696,"Great product, loved the experience. Neque ut ut labore dolore dolorem quisquam sit.",4
+1372,in_app,2025-10-17T23:42:05.454696,"Good value for money, will recommend. Est ipsum dolore modi consectetur neque.",5
+1373,social_media,2025-06-18T03:08:05.454696,Very satisfied with the customer service. Neque quiquia modi quiquia.,5
+1374,chat,2025-09-09T04:47:05.454696,"Average experience, expected some improvements!!!",1
+1375,email,2025-09-06T19:52:05.454696,The app works as intended.,2
+1376,survey,2025-06-12T01:58:05.454696,"Terrible user experience, crashed often. Dolor eius quiquia amet quaerat quaerat adipisci.",3
+1377,email,2025-09-04T14:30:05.454696,"Product is okay, nothing special.",5
+1378,survey,2025-07-12T08:05:05.454696,"Product is okay, nothing special.",1
+1379,in_app,2025-09-24T06:24:05.454696,Late delivery and item was damaged. Quisquam est non quisquam sit amet.,3
+1380,in_app,2025-06-24T04:05:05.454696,Very satisfied with the customer service. Labore amet labore quisquam modi tempora.,5
+1381,social_media,2025-10-26T09:25:05.454696,"Terrible user experience, crashed often. Tempora quisquam aliquam aliquam.",3
+1382,email,2025-05-20T01:13:05.454696,Product stopped working within a week. Sit ut voluptatem non.,3
+1383,chat,2025-10-21T07:01:05.454696,"Terrible user experience, crashed often. Neque eius sit dolore ipsum dolore porro etincidunt.",3
+1384,email,2025-08-24T14:33:05.454696,Product stopped working within a week. Sit quaerat tempora sed.,3
+1385,social_media,2025-07-29T17:13:05.454696,"Product is okay, nothing special.",5
+1386,email,2025-05-22T06:33:05.454696,"Great product, loved the experience. Magnam consectetur voluptatem dolore amet porro adipisci.",5
+1387,survey,2025-06-14T04:00:05.454696,Product stopped working within a week. Dolor tempora ut etincidunt aliquam dolore porro sit.,2
+1388,in_app,2025-06-17T09:51:05.454696,"Great product, loved the experience. Porro dolorem magnam aliquam neque magnam.",4
+1389,chat,2025-07-25T10:23:05.454696,"Product is okay, nothing special.",5
+1390,chat,2025-08-09T13:47:05.454696,"Good value for money, will recommend. Dolore eius neque quaerat.",4
+1391,in_app,2025-10-28T09:54:05.454696,"Great product, loved the experience. Non porro quisquam amet quaerat sed.",4
+1392,survey,2025-10-25T18:51:05.454696,The app works as intended.,2
+1393,social_media,2025-05-04T10:13:05.454696,Very satisfied with the customer service. Ipsum eius dolore modi tempora non.,4
+1394,survey,2025-09-24T06:13:05.454696,"Product is okay, nothing special.",3
+1395,email,2025-09-02T07:22:05.454696,"Good value for money, will recommend. Dolorem neque amet dolore ipsum neque labore sed.",5
+1396,survey,2025-06-26T16:20:05.454696,Very satisfied with the customer service. Ut labore quaerat numquam sit porro velit adipisci.,4
+1397,social_media,2025-07-28T01:18:05.454696,"Terrible user experience, crashed often. Eius quaerat quiquia ut numquam quisquam.",2
+1398,email,2025-05-23T06:55:05.454696,"Great product, loved the experience. Labore dolor quisquam eius voluptatem.",4
+1399,in_app,2025-08-20T18:40:05.454696,"Great product, loved the experience. Dolorem dolore tempora dolorem quiquia amet dolore voluptatem.",5
+1400,in_app,2025-09-12T12:35:05.454696,Late delivery and item was damaged. Neque numquam sed voluptatem.,1
+1401,chat,2025-10-26T06:08:05.454696,"Good value for money, will recommend. Quaerat consectetur magnam neque consectetur neque.",4
+1402,survey,2025-10-05T16:31:05.454696,"Average experience, expected some improvements.",4
+1403,in_app,2025-07-26T15:09:05.454696,Very satisfied with the customer service. Tempora dolor adipisci velit.,4
+1404,survey,2025-09-11T22:03:05.454696,"Good value for money, will recommend. Eius est neque dolor sit aliquam dolor neque.",4
+1405,social_media,2025-09-07T17:04:05.454696,"Product is okay, nothing special.",4
+1406,social_media,2025-10-22T20:24:05.454696,The app works as intended.,3
+1407,chat,2025-08-19T04:55:05.454696,"Great product, loved the experience. Dolorem voluptatem consectetur velit.",5
+1408,chat,2025-05-04T23:02:05.454696,The app works as intended.,5
+1409,in_app,2025-05-25T05:34:05.454696,Fast delivery and excellent packaging. Sed quiquia neque etincidunt etincidunt porro sed.,4
+1410,email,2025-10-29T05:39:05.454696,"Average experience, expected some improvements.",4
+1411,chat,2025-06-19T16:23:05.454696,The app works as intended.,2
+1412,survey,2025-06-18T02:38:05.454696,Fast delivery and excellent packaging!!! Adipisci quaerat consectetur dolor dolore porro amet.,5
+1413,survey,2025-06-01T18:22:05.454696,Fast delivery and excellent packaging!!! Sed ut quiquia adipisci dolore.,4
+1414,chat,2025-06-27T20:50:05.454696,"Good value for money, will recommend. Neque modi magnam non consectetur quiquia labore tempora.",4
+1415,survey,2025-09-24T02:27:05.454696,Customer support didn't help at all. Quiquia consectetur modi numquam quaerat.,3
+1416,email,2025-05-30T23:34:05.454696,Very satisfied with the customer service. Numquam modi velit tempora sit dolor ipsum numquam.,4
+1417,email,2025-05-26T02:10:05.454696,Late delivery and item was damaged!!! Labore dolor ipsum etincidunt.,3
+1418,in_app,2025-06-26T04:30:05.454696,Late delivery and item was damaged. Quisquam etincidunt porro etincidunt.,2
+1419,chat,2025-08-15T14:23:05.454696,Product stopped working within a week!!! Quisquam dolore quiquia numquam dolore modi amet dolorem.,3
+1420,in_app,2025-07-19T01:48:05.454696,"Average experience, expected some improvements.",2
+1421,social_media,2025-08-25T13:21:05.454696,"Great product, loved the experience. Ut tempora adipisci ipsum velit tempora.",5
+1422,in_app,2025-09-03T05:03:05.454696,"Product is okay, nothing special.",3
+1423,email,2025-09-17T04:53:05.454696,Very satisfied with the customer service. Ut numquam aliquam velit neque adipisci.,5
+1424,chat,2025-10-29T04:32:05.454696,"Average experience, expected some improvements.",4
+1425,chat,2025-10-18T17:05:05.454696,"Terrible user experience, crashed often. Numquam tempora quisquam etincidunt.",3
+1426,in_app,2025-08-05T19:47:05.454696,Very satisfied with the customer service. Quiquia dolor porro dolor magnam sed.,5
+1427,in_app,2025-10-08T21:15:05.454696,"Product is okay, nothing special.",1
+1428,chat,2025-08-19T13:03:05.454696,"Good value for money, will recommend. Dolor sed tempora porro sed.",4
+1429,in_app,2025-09-26T08:31:05.454696,Very satisfied with the customer service. Tempora dolor quaerat modi.,4
+1430,chat,2025-05-29T17:47:05.454696,Late delivery and item was damaged. Est etincidunt consectetur ipsum adipisci sed sit.,1
+1431,survey,2025-08-25T03:54:05.454696,"Great product, loved the experience. Sed dolor quisquam voluptatem neque etincidunt etincidunt neque.",5
+1432,social_media,2025-07-11T02:54:05.454696,"Good value for money, will recommend. Labore ut amet aliquam etincidunt.",5
+1433,in_app,2025-09-23T23:29:05.454696,Product stopped working within a week. Ipsum dolore tempora quiquia dolor quaerat adipisci.,3
+1434,survey,2025-10-14T21:09:05.454696,Customer support didn't help at all. Velit ut dolor etincidunt.,2
+1435,social_media,2025-08-06T20:36:05.454696,Fast delivery and excellent packaging. Tempora tempora consectetur modi.,4
+1436,chat,2025-05-24T01:46:05.454696,"Great product, loved the experience. Est tempora neque velit non.",5
+1437,survey,2025-06-15T07:59:05.454696,"Average experience, expected some improvements.",5
+1438,in_app,2025-07-30T06:10:05.454696,"Average experience, expected some improvements.",4
+1439,chat,2025-10-10T08:23:05.454696,"Terrible user experience, crashed often. Etincidunt dolorem dolorem amet ut labore amet.",2
+1440,chat,2025-05-19T19:19:05.454696,"Good value for money, will recommend. Consectetur quisquam tempora quiquia quiquia ut ipsum sit.",5
+1441,survey,2025-08-16T11:40:05.454696,The app works as intended.,4
+1442,in_app,2025-08-24T15:57:05.454696,Fast delivery and excellent packaging!!! Aliquam aliquam dolor etincidunt.,4
+1443,survey,2025-08-31T21:29:05.454696,Late delivery and item was damaged. Neque eius quisquam dolore quiquia sit eius.,1
+1444,email,2025-07-06T22:36:05.454696,Very satisfied with the customer service. Quaerat etincidunt ut sit amet voluptatem.,5
+1445,chat,2025-08-18T20:39:05.454696,Customer support didn't help at all. Consectetur quisquam quisquam tempora eius dolore eius.,3
+1446,email,2025-05-27T08:38:05.454696,"Terrible user experience, crashed often. Neque sed non ut labore magnam eius porro.",2
+1447,email,2025-10-14T17:39:05.454696,"Average experience, expected some improvements.",5
+1448,survey,2025-06-07T12:32:05.454696,"Terrible user experience, crashed often. Eius dolore quiquia magnam ut labore est voluptatem.",3
+1449,email,2025-10-02T01:02:05.454696,"Great product, loved the experience. Quisquam voluptatem numquam modi eius ipsum sed.",5
+1450,chat,2025-09-07T14:11:05.454696,Product stopped working within a week. Sed non dolore sit voluptatem neque aliquam consectetur.,1
+1451,email,2025-07-14T16:37:05.454696,"Terrible user experience, crashed often. Porro consectetur etincidunt magnam amet numquam tempora dolor.",2
+1452,survey,2025-06-27T16:37:05.454696,Customer support didn't help at all. Amet dolore magnam tempora non.,2
+1453,survey,2025-08-20T22:30:05.454696,"Great product, loved the experience. Quiquia modi numquam aliquam modi.",4
+1454,in_app,2025-09-08T16:07:05.454696,Fast delivery and excellent packaging. Voluptatem dolore magnam porro neque magnam sed non.,4
+1455,in_app,2025-07-01T03:38:05.454696,"Terrible user experience, crashed often. Sed adipisci dolorem aliquam magnam labore amet quisquam.",2
+1456,chat,2025-05-09T21:03:05.454696,Very satisfied with the customer service. Dolor dolorem adipisci ut non ut eius sit.,4
+1457,social_media,2025-09-18T07:47:05.454696,The app works as intended.,3
+1458,in_app,2025-07-20T04:09:05.454696,"Average experience, expected some improvements.",3
+1459,in_app,2025-09-07T22:12:05.454696,"Great product, loved the experience!!! Sit dolore modi consectetur.",4
+1460,survey,2025-10-11T10:15:05.454696,"Good value for money, will recommend. Quisquam eius quisquam magnam non.",5
+1461,social_media,2025-10-11T10:05:05.454696,"Average experience, expected some improvements.",5
+1462,survey,2025-08-22T10:02:05.454696,"Product is okay, nothing special.",3
+1463,email,2025-06-24T22:57:05.454696,Customer support didn't help at all. Porro non dolor non dolore tempora adipisci.,1
+1464,chat,2025-09-16T12:05:05.454696,Fast delivery and excellent packaging. Dolorem non voluptatem porro neque ut.,4
+1465,social_media,2025-07-08T01:48:05.454696,"Great product, loved the experience. Quiquia quisquam labore eius etincidunt.",5
+1466,survey,2025-06-13T02:20:05.454696,Very satisfied with the customer service. Aliquam tempora dolorem quaerat eius.,5
+1467,social_media,2025-07-14T14:46:05.454696,"Great product, loved the experience. Porro quisquam numquam eius ut.",5
+1468,social_media,2025-05-22T10:04:05.454696,Customer support didn't help at all. Eius quisquam dolor eius velit etincidunt dolore.,1
+1469,chat,2025-10-24T16:50:05.454696,"Great product, loved the experience. Ipsum amet consectetur neque.",5
+1470,in_app,2025-10-06T10:36:05.454696,Late delivery and item was damaged!!! Labore modi adipisci aliquam quiquia voluptatem eius.,1
+1471,chat,2025-10-10T23:45:05.454696,Customer support didn't help at all. Modi amet neque quiquia.,3
+1472,social_media,2025-05-08T22:41:05.454696,Customer support didn't help at all. Quiquia est labore porro eius sed quaerat sit.,3
+1473,social_media,2025-07-31T12:21:05.454696,"Great product, loved the experience!!! Magnam quisquam etincidunt amet modi consectetur.",5
+1474,social_media,2025-09-09T04:00:05.454696,Product stopped working within a week. Adipisci dolor voluptatem aliquam magnam magnam adipisci.,3
+1475,survey,2025-08-16T04:13:05.454696,"Terrible user experience, crashed often. Aliquam dolore etincidunt numquam non aliquam adipisci.",1
+1476,in_app,2025-08-14T04:38:05.454696,Late delivery and item was damaged. Labore modi amet quisquam sed sed dolore labore.,3
+1477,email,2025-08-28T14:33:05.454696,Product stopped working within a week. Dolore porro quisquam consectetur labore quisquam dolorem.,1
+1478,chat,2025-10-30T12:11:05.454696,"Product is okay, nothing special.",5
+1479,email,2025-08-21T15:02:05.454696,Fast delivery and excellent packaging. Aliquam dolorem tempora labore sed non dolore.,4
+1480,email,2025-08-03T18:19:05.454696,Customer support didn't help at all. Magnam amet porro ipsum.,1
+1481,chat,2025-09-16T06:54:05.454696,"Product is okay, nothing special.",4
+1482,social_media,2025-07-18T02:05:05.454696,Very satisfied with the customer service. Non aliquam modi numquam sed amet.,5
+1483,chat,2025-07-27T06:18:05.454696,"Terrible user experience, crashed often. Ipsum adipisci quaerat adipisci labore amet etincidunt amet.",1
+1484,email,2025-07-21T13:09:05.454696,Product stopped working within a week. Eius dolor tempora aliquam quiquia.,1
+1485,social_media,2025-07-03T17:30:05.454696,"Good value for money, will recommend. Etincidunt amet non voluptatem est.",5
+1486,in_app,2025-08-23T12:16:05.454696,Very satisfied with the customer service. Ut dolor magnam eius.,5
+1487,survey,2025-06-22T16:35:05.454696,"Terrible user experience, crashed often. Labore consectetur quiquia ut dolore quiquia.",3
+1488,social_media,2025-10-12T05:37:05.454696,"Great product, loved the experience. Numquam eius non ipsum tempora est est.",4
+1489,chat,2025-06-05T09:20:05.454696,"Terrible user experience, crashed often. Dolore magnam aliquam porro porro velit velit.",1
+1490,chat,2025-09-22T16:33:05.454696,Customer support didn't help at all. Dolore consectetur labore modi.,2
+1491,email,2025-06-13T10:46:05.454696,The app works as intended.,5
+1492,in_app,2025-08-02T21:29:05.454696,Fast delivery and excellent packaging. Labore ipsum aliquam sed dolorem quisquam non.,4
+1493,email,2025-08-31T12:43:05.454696,Fast delivery and excellent packaging. Velit dolorem voluptatem eius quiquia.,4
+1494,in_app,2025-07-12T18:46:05.454696,Fast delivery and excellent packaging. Aliquam labore velit magnam tempora.,4
+1495,chat,2025-07-10T09:54:05.454696,"Great product, loved the experience. Consectetur quaerat amet dolorem numquam.",4
+1496,social_media,2025-05-18T15:59:05.454696,"Product is okay, nothing special.",4
+1497,email,2025-08-08T00:55:05.454696,Late delivery and item was damaged. Neque dolorem consectetur eius ut voluptatem voluptatem.,3
+1498,email,2025-09-20T11:01:05.454696,"Average experience, expected some improvements.",4
+1499,email,2025-09-14T04:26:05.454696,Late delivery and item was damaged. Porro est consectetur aliquam non.,1
+1500,chat,2025-05-28T00:39:05.454696,"Average experience, expected some improvements.",4
